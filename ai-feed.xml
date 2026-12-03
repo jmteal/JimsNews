@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>AI Daily Briefing</title>
+    <link>https://jmteal.github.io/JimsNews/</link>
+    <description>Daily AI news from James's newsletters, with the articles read, by two anchors.</description>
+    <language>en-us</language>
+    <itunes:author>Daily Briefing</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology"/>
+    <item>
+      <title>AI Daily Briefing, December 3, 2026</title>
+      <description>AI news from your newsletters, with the articles read.</description>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 -0800</pubDate>
+      <guid isPermaLink="false">ai-2026-12-03</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/ai-2026-12-03.mp3" length="779011" type="audio/mpeg"/>
+      <itunes:duration>00:01:37</itunes:duration>
+    </item>
+  </channel>
+</rss>
