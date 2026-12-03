@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Daily Briefing</title>
+    <link>https://jmteal.github.io/JimsNews/</link>
+    <description>Morning briefing from James's Substack email, read by two anchors.</description>
+    <language>en-us</language>
+    <itunes:author>Daily Briefing</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="News"/>
+    <item>
+      <title>Substack briefing sample, December 3, 2026</title>
+      <description>Sample two-anchor briefing to test playback.</description>
+      <pubDate>Thu, 03 Dec 2026 10:40:00 -0800</pubDate>
+      <guid isPermaLink="false">2026-12-03-sample</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/2026-12-03-sample.mp3" length="171703" type="audio/mpeg"/>
+      <itunes:duration>00:00:21</itunes:duration>
+    </item>
+  </channel>
+</rss>
