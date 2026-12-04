@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Weekly Market Briefing</title>
+    <link>https://jmteal.github.io/JimsNews/</link>
+    <description>Two analysts on Merrill Lynch and Fisher Investments outlooks. Commentary, not personal investment advice.</description>
+    <language>en-us</language>
+    <itunes:author>Daily Briefing</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="News"/>
+    <item>
+      <title>Weekly Market Briefing, December 3, 2026</title>
+      <description>Initial run: Fisher vs Merrill outlook tracker.</description>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 -0800</pubDate>
+      <guid isPermaLink="false">weekly-2026-12-03</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/weekly-2026-12-03.mp3" length="997371" type="audio/mpeg"/>
+      <itunes:duration>00:02:04</itunes:duration>
+    </item>
+  </channel>
+</rss>
