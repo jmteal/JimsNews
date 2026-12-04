@@ -9,12 +9,12 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
-      <title>Substack Briefing, December 4, 2026 (two-anchor)</title>
-      <description>Substack posts from the last day, read by two anchors.</description>
-      <pubDate>Fri, 04 Dec 2026 08:10:00 -0800</pubDate>
-      <guid isPermaLink="false">substack-2026-12-04</guid>
-      <enclosure url="https://jmteal.github.io/JimsNews/episodes/substack-2026-12-04.mp3" length="1241663" type="audio/mpeg"/>
-      <itunes:duration>00:02:35</itunes:duration>
+      <title>Substack Briefing, December 4, 2026 (sources, detailed overview)</title>
+      <description>Source roundup, detailed article overview, and paywall notes, read by two anchors.</description>
+      <pubDate>Fri, 04 Dec 2026 08:25:00 -0800</pubDate>
+      <guid isPermaLink="false">substack-2026-12-04-v2</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/substack-2026-12-04-v2.mp3" length="2532125" type="audio/mpeg"/>
+      <itunes:duration>00:05:16</itunes:duration>
     </item>
     <item>
       <title>Substack Briefing, December 3, 2026 (two-anchor, full)</title>
