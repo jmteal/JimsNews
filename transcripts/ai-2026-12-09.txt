@@ -1,0 +1,14 @@
+A: Welcome to the AI briefing for Wednesday, December 9, 2026. I'm Ava, and with me as always is Michael.
+B: Good to be here. Today's AI story is really about the gap between what the labs can do and what businesses can actually use.
+A: Nate's newsletter this week lays out seven predictions for 2027, and one of them is a warning for anyone who has been promised a productivity boom.
+B: The line that stuck with me was from a European bank's CFO: everyone tells him they save two hours a day, and he cannot see it anywhere in the results.
+A: Nate calls it pocket AI. The employee gets the benefit, the spare time, but the company's numbers don't move, because the processes around the employee never changed.
+B: And engineering is a good example. A team produces more proposed code changes, but the review queue just gets longer. Faster output doesn't help if the bottleneck is downstream.
+A: The other big theme is that the most capable models may stay inside the labs. Nate points to METR's November review of Anthropic's research, which estimated the company was improving capabilities at roughly twice its earlier pace, on internal models the public has not seen.
+B: So the public release is becoming a worse guide to how far the technology has moved. That matters for anyone planning around the next product launch.
+A: Now to hardware. This week's Pulse newsletter reports that at re:Invent, AWS put a new chip system into limited preview. The claim is up to 2,200 tokens per second on a very large model, against more than 400 on the current Trainium3 alone.
+B: Notice what that means for buyers. The unit of sale is shifting from raw capability to answers per second per dollar. There is no independent benchmark yet, so treat the speed claim as a promise until someone else measures it.
+A: The same newsletter notes that AWS says it now installs an AI chip every fourteen seconds.
+B: That is the rate story again. In AI infrastructure, the first unit proves the design, and the rate decides the revenue.
+A: That's the AI briefing for Wednesday, December 9. Thanks for listening.
+B: See you tomorrow.

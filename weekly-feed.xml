@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>Weekly Market Briefing, December 9, 2026</title>
+      <description>Finance news: Fed decision, markets close, Nvidia filing. Commentary, not personal investment advice.</description>
+      <pubDate>Wed, 09 Dec 2026 15:00:00 -0800</pubDate>
+      <guid isPermaLink="false">weekly-2026-12-09</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/weekly-2026-12-09.mp3" length="1668240" type="audio/mpeg"/>
+      <itunes:duration>00:01:44</itunes:duration>
+    </item>
+    <item>
       <title>Weekly Market Briefing, December 3, 2026</title>
       <description>Initial run: Fisher vs Merrill outlook tracker.</description>
       <pubDate>Thu, 03 Dec 2026 15:00:00 -0800</pubDate>
