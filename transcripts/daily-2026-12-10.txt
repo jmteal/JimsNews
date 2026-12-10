@@ -1,0 +1,34 @@
+A: Good morning, and welcome to the JimsNews Daily Briefing for Thursday, December 10th. I'm Ava.
+B: And I'm Michael. Today we've got a cooling forecast for AI data center spending, two new standards for how AI agents talk to each other and to your accounts, a big image model update from Google, and then the Federal Reserve, which raised rates again yesterday.
+A: Let's start with AI.
+B: The Deep View led this week with a story about money. Bloomberg Intelligence cut its forecast for spending by the so-called neoclouds, the GPU rental companies like CoreWeave, Nebius and Nscale. The forecast for 2027 through 2030 dropped about forty percent, from roughly 1.3 trillion dollars to 755 billion.
+A: That's a big cut. What's behind it?
+B: Financing and permitting, according to the report. Building data centers takes power and permits, and borrowing for them has gotten harder. Bloomberg Intelligence also trimmed its spending forecasts for Microsoft by eleven percent and Amazon by two percent. Their analyst Mandeep Singh is the name on it.
+A: And The Deep View tied that to a quieter story. Two vibe-coding startups shut down. Anything, which hit a hundred million dollar valuation about a year ago, announced its closure on Monday. Rocket, a company in India, closed in late November.
+B: The point The Deep View made is that a spending slowdown at the top can roll downhill to the small companies built on cheap compute.
+A: Now, on the other side of the ledger, Visa put out research on what it calls AI builders. That's people paying for AI tools to make things. Visa counts more than 1.2 million of them, growing by about a hundred thousand a month. They're under two percent of AI tool users but more than a quarter of the spending.
+B: And their spend per card is up 41 percent year over year, against 26 percent for everyone else. Nearly half of them are what Visa calls moonlighters, building on the side.
+A: Okay, standards. Two this week, and they fit together.
+B: First, OpenAI, Microsoft, Nvidia and Notion published an open letter calling for an interoperable context standard. The idea is that what an AI agent knows about your work should move with you between tools. The Deep View reports it builds on MCP, the Model Context Protocol, and on Agent Skills.
+A: Second, from TLDR AI: a group including Anthropic, OpenAI, Okta, Ping Identity and Defakto released something called the Workload Authorization Grant, or WAG. It's an open standard built on OAuth for letting an AI agent act on an account with permission that's scoped and checkable.
+B: That one's right in your wheelhouse, Jim. TLDR says Claude Managed Agents supports it in beta.
+A: Moving to models. Google released Nano Banana 3, its image model. Google's own blog says it can pick out objects in a picture, split an image into editable layers, recolor things by exact hex code, change the font of text in an image, and output SVG.
+B: It makes images at 1K or 2K natively and upscales to 4K or 8K. Every image carries Google's SynthID watermark plus C2PA content credentials. It's rolling out in the Gemini app, Search, AI Studio and the API, and inside Adobe and Figma. Google didn't give pricing.
+A: Meanwhile Meta's Muse Ember 1.1 scored 41 on the Artificial Analysis index, which TLDR notes puts it just ahead of Claude Haiku 5.5.
+B: On chips, The Fog Signal's weekly Pulse covered an AWS preview called Trainium3SR. It's built around a huge amount of on-chip memory, 512 gigabytes of SRAM, and Amazon claims up to 2,200 tokens per second on a 1.1 trillion parameter model, against about 400 before.
+A: With the caveat that nobody outside Amazon has benchmarked it yet.
+B: Right. The same newsletter says Amazon booked 120 more New Glenn launches from Blue Origin for its Leo satellites. And Tesla's Cybercab robotaxis start giving rides in Miami today, with 175 to 250 cars and up to 25,000 rides a week planned.
+A: Last AI item, on policy. Microsoft called for urgent AI safety laws, including keeping the most advanced research inside governments and national labs, and know-your-customer rules for cloud providers. We couldn't open the Guardian's full article, so that's from TLDR's summary.
+B: And TLDR also flagged Zvi Mowshowitz's take on two California bills, AB 1 and SB 27, if you want the policy deep dive.
+A: Now to money. The big news: the Federal Reserve raised its key rate by a quarter point yesterday.
+B: The New York Times reported the move defied President Trump, who had written directly to Fed officials pushing for lower rates. The Fed also signaled at least two more increases next year.
+A: This is the second hike this year under Chair Kevin Warsh. The first came in September, which was the Fed's first increase since 2023.
+B: And the timing matters, because the November inflation report, CPI, comes out today. That will tell us whether the Fed's worry about sticky inflation is holding up.
+A: Fisher Investments' general view this week is that seasonal patterns, like a year-end rally, aren't something to plan around.
+B: Fisher also suggests keeping the wave of borrowing by the big AI companies in perspective. That pairs with the Bloomberg forecast cut we started with, since both are about how the AI buildout gets paid for. And on the IPO front, OpenAI's Greg Brockman told Fortune that an IPO in 2027 is likely.
+A: Merrill's year-ahead outlook landed too. It's called Viewpoint 2027, and the title calls next year a decisive moment for markets in a show-me year.
+B: A couple of other numbers. Fortune ran a piece arguing the roughly two trillion dollar federal deficit is boosting economic growth. And LinkedIn passed along that tech employment topped 7.13 million in November.
+A: A reminder that this is commentary from the newsletters, not personal investment advice.
+B: That's the briefing. Sources today were The Deep View, TLDR AI, Google's blog, The Fog Signal, The New York Times, Fisher Investments, Merrill, Fortune and LinkedIn.
+A: Watch the CPI number this morning and the Cybercab launch in Miami. I'm Ava.
+B: I'm Michael. See you tomorrow.
