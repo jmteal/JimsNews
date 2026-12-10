@@ -1,0 +1,33 @@
+A: Good evening, and welcome to the JimsNews Evening Briefing for Thursday, December tenth. I'm Ava.
+B: And I'm Michael. It was a rough day on Wall Street. Inflation came in a little cooler but still too hot, stocks slid, and Nvidia warned investors about fallout from the investigations around its CEO.
+A: Then in AI: Google puts its Gemini agent to work across Workspace, a survey says checking AI agents can be more work than doing the job, and AI is turning up in some surprising corners of science.
+B: Start with inflation. The New York Times reported that consumer prices in November were up three point seven percent from a year earlier.
+A: That's a slightly tamer reading than before, right?
+B: Slightly. But the Times said underlying inflation is still too strong for comfort. And coming the day after the Fed raised rates, investors read it as more hikes ahead.
+A: And the market didn't like that.
+B: No. The S and P five hundred fell nearly three percent on Thursday, its worst one-day drop in almost three weeks. The Times pointed to both the inflation data and signs of a pullback in A I.
+A: Which brings us to Nvidia. WIRED reports that in a delayed earnings filing, Nvidia warned investors of possible financial fallout from the scandal around chief executive Jensen Huang. The filing disclosed new details about government investigations, and about the White House's role in reinstating Huang as CEO.
+B: WIRED also reports that congressional investigators want to question Commerce Secretary Howard Lutnick about whether his department gave Nvidia sensitive information. So this story isn't going away soon.
+A: One more for the money file. Fortune's headline this week: OpenAI president Greg Brockman told the magazine an initial public offering in twenty twenty-seven is likely.
+B: If that happens, it would be one of the biggest listings ever. Worth watching how a rate-hiking Fed and a jittery A I trade shape that timing.
+A: Now to A I. Google is expanding its Gemini agent for business worldwide, according to TLDR. It now works inside Workspace apps like Gmail and Sheets, and it runs tasks in the cloud.
+B: The interesting part is what Google calls minis. These are smaller, specialized agents for recurring personal or team work. Each one gets its own identity, limited permissions, and approval checkpoints before it does anything sensitive.
+A: That's the right instinct, because here's the other side of the story. An E Y survey, reported by The Register, found that fifty-eight percent of employees say checking an A I agent's work takes more effort than doing the task themselves.
+B: Ninety-five percent say they use A I at work. But only thirty-five percent say their company has actually redesigned its workflows around it.
+A: That lines up with what we heard yesterday. People get the time back, but the company's processes don't change, so the gains don't show up.
+B: Anthropic, meanwhile, launched something called Explore. It's a page for finding tools people have already built with Claude, like dashboards, calculators and task trackers, so teams don't build the same thing twice. Team and Enterprise customers get their own page.
+A: On the creative side, Midjourney released version nine. It previews images as you type, adds a thinking mode for longer prompts, and brings a four K upscaler and better typography.
+B: Here's a fun one. Anthropic says Claude found a bright dwarf planet candidate beyond Neptune in public telescope data, in just under five hours.
+A: Who asked it to look?
+B: A researcher who was new to planet hunting. They'd asked it to search for the hypothetical Planet Nine. It didn't find that, but it found something.
+A: And bigger still: Quanta Magazine reports that researchers, using internal models from OpenAI and Anthropic, partially solved the Yang-Mills problem, one of the Millennium Prize problems in physics.
+B: Partially is the key word. The full problem is still open. But Quanta says the work suggests physicists have the theory right, and that a complete solution may now be within reach.
+A: Over to the US and China. The Deep View reports that Britain's A I Security Institute found Kimi K three point one Pro, from the Chinese lab Moonshot, performed about as well as Anthropic's Claude Mythos five on its cyber attack test ranges.
+B: And it's the first open-weight model to reach that level. The institute's warning was simple: once a model's weights are out, its safeguards can be removed, and it can't be recalled.
+A: Some Chinese labs seem to agree. MiniMax restricted parts of its newest model and delayed open-sourcing it, and DeepSeek said it may hold back future open releases for safety reasons.
+B: Add tighter US export controls on A I chips, and The Deep View argues that this slowdown could give safety rules a little time to catch up.
+A: One for the home lab before we go. Cloudflare is raising prices on its R two storage by twenty-three percent, from one and a half cents to one point eight five cents per gigabyte per month.
+B: Downloads stay free. New subscriptions pay the new rate in January, and existing customers in March.
+B: That's the evening briefing. Sources today were The New York Times, WIRED, Fortune, TLDR, The Register, Quanta Magazine and The Deep View.
+A: Tomorrow morning, watch how markets digest today's sell-off. I'm Ava.
+B: And I'm Michael. Thanks for listening.
