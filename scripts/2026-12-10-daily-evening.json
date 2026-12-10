@@ -1,0 +1,222 @@
+{
+ "schema": 1,
+ "date": "2026-12-10",
+ "feed": "daily",
+ "guid": "daily-2026-12-10-evening",
+ "title": "JimsNews Evening Briefing, December 10, 2026",
+ "description": "Inflation, a market sell-off and Nvidia's warning, Gemini agents in Workspace, AI in science, and China's open models, read by two anchors.",
+ "voices": {
+  "A": {
+   "name": "Ava",
+   "voice": "af_heart"
+  },
+  "B": {
+   "name": "Michael",
+   "voice": "am_michael"
+  }
+ },
+ "speed": 1.0,
+ "pause_ms": {
+  "turn": 350,
+  "segment": 900
+ },
+ "segments": [
+  {
+   "id": "open",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Good evening, and welcome to the JimsNews Evening Briefing for Thursday, December tenth. I'm Ava."
+    },
+    {
+     "speaker": "B",
+     "text": "And I'm Michael. It was a rough day on Wall Street. Inflation came in a little cooler but still too hot, stocks slid, and Nvidia warned investors about fallout from the investigations around its CEO."
+    },
+    {
+     "speaker": "A",
+     "text": "Then in AI: Google puts its Gemini agent to work across Workspace, a survey says checking AI agents can be more work than doing the job, and AI is turning up in some surprising corners of science."
+    }
+   ]
+  },
+  {
+   "id": "markets",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Start with inflation. The New York Times reported that consumer prices in November were up three point seven percent from a year earlier."
+    },
+    {
+     "speaker": "A",
+     "text": "That's a slightly tamer reading than before, right?"
+    },
+    {
+     "speaker": "B",
+     "text": "Slightly. But the Times said underlying inflation is still too strong for comfort. And coming the day after the Fed raised rates, investors read it as more hikes ahead."
+    },
+    {
+     "speaker": "A",
+     "text": "And the market didn't like that."
+    },
+    {
+     "speaker": "B",
+     "text": "No. The S and P five hundred fell nearly three percent on Thursday, its worst one-day drop in almost three weeks. The Times pointed to both the inflation data and signs of a pullback in A I."
+    },
+    {
+     "speaker": "A",
+     "text": "Which brings us to Nvidia. WIRED reports that in a delayed earnings filing, Nvidia warned investors of possible financial fallout from the scandal around chief executive Jensen Huang. The filing disclosed new details about government investigations, and about the White House's role in reinstating Huang as CEO."
+    },
+    {
+     "speaker": "B",
+     "text": "WIRED also reports that congressional investigators want to question Commerce Secretary Howard Lutnick about whether his department gave Nvidia sensitive information. So this story isn't going away soon."
+    },
+    {
+     "speaker": "A",
+     "text": "One more for the money file. Fortune's headline this week: OpenAI president Greg Brockman told the magazine an initial public offering in twenty twenty-seven is likely."
+    },
+    {
+     "speaker": "B",
+     "text": "If that happens, it would be one of the biggest listings ever. Worth watching how a rate-hiking Fed and a jittery A I trade shape that timing."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Now to A I. Google is expanding its Gemini agent for business worldwide, according to TLDR. It now works inside Workspace apps like Gmail and Sheets, and it runs tasks in the cloud."
+    },
+    {
+     "speaker": "B",
+     "text": "The interesting part is what Google calls minis. These are smaller, specialized agents for recurring personal or team work. Each one gets its own identity, limited permissions, and approval checkpoints before it does anything sensitive."
+    },
+    {
+     "speaker": "A",
+     "text": "That's the right instinct, because here's the other side of the story. An E Y survey, reported by The Register, found that fifty-eight percent of employees say checking an A I agent's work takes more effort than doing the task themselves."
+    },
+    {
+     "speaker": "B",
+     "text": "Ninety-five percent say they use A I at work. But only thirty-five percent say their company has actually redesigned its workflows around it."
+    },
+    {
+     "speaker": "A",
+     "text": "That lines up with what we heard yesterday. People get the time back, but the company's processes don't change, so the gains don't show up."
+    },
+    {
+     "speaker": "B",
+     "text": "Anthropic, meanwhile, launched something called Explore. It's a page for finding tools people have already built with Claude, like dashboards, calculators and task trackers, so teams don't build the same thing twice. Team and Enterprise customers get their own page."
+    },
+    {
+     "speaker": "A",
+     "text": "On the creative side, Midjourney released version nine. It previews images as you type, adds a thinking mode for longer prompts, and brings a four K upscaler and better typography."
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Here's a fun one. Anthropic says Claude found a bright dwarf planet candidate beyond Neptune in public telescope data, in just under five hours."
+    },
+    {
+     "speaker": "A",
+     "text": "Who asked it to look?"
+    },
+    {
+     "speaker": "B",
+     "text": "A researcher who was new to planet hunting. They'd asked it to search for the hypothetical Planet Nine. It didn't find that, but it found something."
+    },
+    {
+     "speaker": "A",
+     "text": "And bigger still: Quanta Magazine reports that researchers, using internal models from OpenAI and Anthropic, partially solved the Yang-Mills problem, one of the Millennium Prize problems in physics."
+    },
+    {
+     "speaker": "B",
+     "text": "Partially is the key word. The full problem is still open. But Quanta says the work suggests physicists have the theory right, and that a complete solution may now be within reach."
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Over to the US and China. The Deep View reports that Britain's A I Security Institute found Kimi K three point one Pro, from the Chinese lab Moonshot, performed about as well as Anthropic's Claude Mythos five on its cyber attack test ranges."
+    },
+    {
+     "speaker": "B",
+     "text": "And it's the first open-weight model to reach that level. The institute's warning was simple: once a model's weights are out, its safeguards can be removed, and it can't be recalled."
+    },
+    {
+     "speaker": "A",
+     "text": "Some Chinese labs seem to agree. MiniMax restricted parts of its newest model and delayed open-sourcing it, and DeepSeek said it may hold back future open releases for safety reasons."
+    },
+    {
+     "speaker": "B",
+     "text": "Add tighter US export controls on A I chips, and The Deep View argues that this slowdown could give safety rules a little time to catch up."
+    }
+   ]
+  },
+  {
+   "id": "cloud",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "One for the home lab before we go. Cloudflare is raising prices on its R two storage by twenty-three percent, from one and a half cents to one point eight five cents per gigabyte per month."
+    },
+    {
+     "speaker": "B",
+     "text": "Downloads stay free. New subscriptions pay the new rate in January, and existing customers in March."
+    }
+   ]
+  },
+  {
+   "id": "close",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "That's the evening briefing. Sources today were The New York Times, WIRED, Fortune, TLDR, The Register, Quanta Magazine and The Deep View."
+    },
+    {
+     "speaker": "A",
+     "text": "Tomorrow morning, watch how markets digest today's sell-off. I'm Ava."
+    },
+    {
+     "speaker": "B",
+     "text": "And I'm Michael. Thanks for listening."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "name": "The New York Times",
+   "url": ""
+  },
+  {
+   "name": "WIRED",
+   "url": ""
+  },
+  {
+   "name": "Fortune",
+   "url": ""
+  },
+  {
+   "name": "TLDR",
+   "url": ""
+  },
+  {
+   "name": "The Register",
+   "url": ""
+  },
+  {
+   "name": "Quanta Magazine",
+   "url": ""
+  },
+  {
+   "name": "The Deep View",
+   "url": ""
+  }
+ ]
+}
