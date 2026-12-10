@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "date": "2026-12-10",
+  "feed": "ai",
+  "guid": "ai-2026-12-10",
+  "title": "AI Daily Briefing, December 10, 2026",
+  "description": "AI news from your newsletters, with the articles read.",
+  "voices": {
+    "A": {"name": "Ava", "voice": "af_heart"},
+    "B": {"name": "Michael", "voice": "am_michael"}
+  },
+  "speed": 1.0,
+  "pause_ms": {"turn": 350, "segment": 900},
+  "segments": [
+    {"id": "open", "lines": [
+      {"speaker": "A", "text": "Welcome to the AI briefing for Thursday, December tenth. I'm Ava, and with me is Michael."},
+      {"speaker": "B", "text": "Good to be here."}
+    ]},
+    {"id": "ai", "lines": [
+      {"speaker": "A", "text": "First story goes here, as plain speech."},
+      {"speaker": "B", "text": "And the reply, with numbers spelled the way they're said, like twenty-two hundred."}
+    ]},
+    {"id": "close", "lines": [
+      {"speaker": "A", "text": "That's the AI briefing for Thursday, December tenth. Thanks for listening."},
+      {"speaker": "B", "text": "See you tomorrow."}
+    ]}
+  ],
+  "sources": [{"name": "TLDR AI", "url": "https://tldr.tech/ai"}]
+}

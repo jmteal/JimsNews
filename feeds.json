@@ -1,0 +1,7 @@
+{
+  "feeds": {
+    "daily": {"file": "feed.xml", "title": "Daily Briefing"},
+    "ai": {"file": "ai-feed.xml", "title": "AI Daily Briefing"},
+    "weekly": {"file": "weekly-feed.xml", "title": "Weekly Market Briefing"}
+  }
+}
