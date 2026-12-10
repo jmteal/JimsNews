@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Evening Briefing, December 10, 2026</title>
+      <description>AI agents meet reality, AI does science, and open models rise; then inflation, the sell-off, Nvidia and who pays for AI hardware. Sources: The New York Times, WIRED, Fortune, TLDR, The Register, Quanta Magazine, The Deep View, The Sequence, The Fog Signal, Nate's Substack.</description>
+      <pubDate>Thu, 10 Dec 2026 14:28:13 -0800</pubDate>
+      <guid isPermaLink="false">daily-2026-12-10-evening-2</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2026-12-10-evening-2.mp3" length="8220030" type="audio/mpeg"/>
+      <itunes:duration>00:08:34</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Daily Briefing, December 10, 2026</title>
       <description>AI and finance news from Jim&#39;s newsletters, read by two anchors.</description>
       <pubDate>Thu, 10 Dec 2026 06:00:00 -0800</pubDate>
