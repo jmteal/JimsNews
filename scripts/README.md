@@ -25,3 +25,13 @@ Text is plain speech: numbers spelled as spoken, each line under about 400
 characters. See `examples/2026-12-10-ai.json`.
 
 The page is public, so a script should hold nothing that isn't meant for it.
+
+## Adding a script
+
+Open a pull request against `main` that only adds or changes
+`scripts/YYYY-MM-DD-<feed>.json` files, and open it ready for review, not
+as a draft. The `Auto-merge daily scripts` workflow checks each file
+(valid JSON, schema 1, required fields, the file name matches `date`, every
+line has a known speaker and text) and merges the pull request. A pull
+request that touches anything else, comes from a fork or is a draft waits
+for a person.

@@ -1,0 +1,94 @@
+name: Auto-merge daily scripts
+
+# Merges a pull request on its own when all it does is add or change
+# episode scripts (scripts/YYYY-MM-DD-<feed>.json) and each one is valid.
+# Anything else in the pull request, a draft, or a branch from a fork
+# leaves it for a person to review.
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: auto-merge-scripts-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  auto-merge:
+    if: >-
+      github.event.pull_request.draft == false &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.base.ref == 'main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check that only scripts changed
+        id: files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/pulls/$PR/files" --paginate \
+            --jq '.[] | [.status, .filename] | @tsv' > files.tsv
+          cat files.tsv
+          ok=true
+          while IFS=$'\t' read -r status name; do
+            case "$status" in added|modified) ;; *) echo "Not allowed: $status $name"; ok=false ;; esac
+            if ! [[ "$name" =~ ^scripts/[0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z0-9-]+\.json$ ]]; then
+              echo "Not a script file: $name"; ok=false
+            fi
+          done < files.tsv
+          [ -s files.tsv ] || ok=false
+          echo "ok=$ok" >> "$GITHUB_OUTPUT"
+
+      - name: Check out the pull request
+        if: steps.files.outputs.ok == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+
+      - name: Validate scripts
+        if: steps.files.outputs.ok == 'true'
+        run: |
+          cut -f2 files.tsv > names.txt
+          python3 -I - names.txt <<'PY'
+          import json, re, sys
+          need = {"schema", "date", "feed", "guid", "title", "description",
+                  "voices", "segments"}
+          bad = False
+          for path in open(sys.argv[1]).read().split():
+              try:
+                  d = json.load(open(path))
+              except Exception as e:
+                  print(f"{path}: not valid JSON ({e})"); bad = True; continue
+              missing = need - d.keys()
+              if missing:
+                  print(f"{path}: missing {sorted(missing)}"); bad = True
+              if d.get("schema") != 1:
+                  print(f"{path}: schema must be 1"); bad = True
+              if not path.split("/")[-1].startswith(str(d.get("date", ""))):
+                  print(f"{path}: file name and date differ"); bad = True
+              voices = set((d.get("voices") or {}).keys())
+              for seg in d.get("segments") or []:
+                  for line in seg.get("lines") or []:
+                      if line.get("speaker") not in voices:
+                          print(f"{path}: unknown speaker {line.get('speaker')}"); bad = True
+                      if not str(line.get("text", "")).strip():
+                          print(f"{path}: empty line in {seg.get('id')}"); bad = True
+          sys.exit(1 if bad else 0)
+          PY
+
+      - name: Merge
+        if: steps.files.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+          BRANCH: ${{ github.event.pull_request.head.ref }}
+        run: |
+          gh api -X PUT "repos/$GITHUB_REPOSITORY/pulls/$PR/merge" \
+            -f merge_method=merge -f sha="$SHA"
+          gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$BRANCH" || true
