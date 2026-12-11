@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Daily Briefing, December 11, 2026</title>
+      <description>Anthropic raises its own risk rating, Washington edges closer to the AI labs, a fifty billion dollar data center vote in Arizona, AI revenue forecasts against financing strain, and what AI is doing to entry-level jobs. Sources: Anthropic, Axios, The Deep View, TLDR, WIRED, Fortune, TechCrunch, Epoch AI, Google, Fidelity Viewpoints.</description>
+      <pubDate>Fri, 11 Dec 2026 09:06:47 -0800</pubDate>
+      <guid isPermaLink="false">daily-2026-12-11</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2026-12-11.mp3" length="9963388" type="audio/mpeg"/>
+      <itunes:duration>00:10:23</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Evening Briefing, December 10, 2026</title>
       <description>AI agents meet reality, AI does science, and open models rise; then inflation, the sell-off, Nvidia and who pays for AI hardware. Sources: The New York Times, WIRED, Fortune, TLDR, The Register, Quanta Magazine, The Deep View, The Sequence, The Fog Signal, Nate's Substack.</description>
       <pubDate>Thu, 10 Dec 2026 14:36:26 -0800</pubDate>
