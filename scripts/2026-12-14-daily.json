@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "feed": "daily",
+  "guid": "daily-2026-12-14",
+  "title": "JimsNews Daily Briefing, December 14, 2026",
+  "description": "Nvidia's China chip sales under scrutiny, AI in policing, a dwarf planet found with Claude, new AI image tools, AI wealth turning to philanthropy, and a calm weekly read on the economy.",
+  "voices": {
+    "A": {
+      "name": "Ava",
+      "voice": "af_heart"
+    },
+    "B": {
+      "name": "Michael",
+      "voice": "am_michael"
+    }
+  },
+  "speed": 1.0,
+  "pause_ms": {
+    "turn": 350,
+    "segment": 900
+  },
+  "segments": [
+    {
+      "id": "open",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, and welcome to the JimsNews Daily Briefing for Monday, December fourteenth. I'm Ava."
+        },
+        {
+          "speaker": "B",
+          "text": "And I'm Michael. AI first, then finance. We'll start with the big themes across our sources, then get into the stories."
+        },
+        {
+          "speaker": "A",
+          "text": "Today the AI news is about chips, China and accountability, plus some striking new uses for AI tools. The money news is about AI wealth, a few business moves, and a calm read on the economy."
+        }
+      ]
+    },
+    {
+      "id": "ai-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Three themes in AI this morning. First, Nvidia's chip sales to China are under a bright light, with a long WIRED investigation and new pressure from senators in both parties."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, AI is reaching further into policing and surveillance, and not everyone advising the companies is comfortable with it."
+        },
+        {
+          "speaker": "B",
+          "text": "And third, AI as a working tool keeps getting more capable, from astronomy to image editing."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Start with the chips. WIRED's Garrett Graff has a long piece arguing that what it calls the Jensen Huang scandal built up over years, and laying out, step by step, how WIRED says advanced Nvidia chips reached China through illicit channels."
+        },
+        {
+          "speaker": "B",
+          "text": "The Washington Post reports a bipartisan group of senators has drafted a letter pressing Commerce Secretary Howard Lutnick to crack down on Nvidia chip exports to China. The timing matters, because Lutnick is due to testify on Thursday."
+        },
+        {
+          "speaker": "A",
+          "text": "The New York Times notes President Trump and Chinese leader Xi Jinping meet in Miami today, their fourth meeting since May. Chips aren't the headline item there, but the export fight is part of the backdrop."
+        },
+        {
+          "speaker": "B",
+          "text": "Now policing. WIRED reports Axon, the company behind the Taser and police body cameras, is testing face recognition, license plate reading through Ring cameras, and drones that carry Tasers. WIRED says Axon's own ethics advisers had warned against those ideas."
+        },
+        {
+          "speaker": "A",
+          "text": "The Times also reports some police departments are using AI to trace bullets themselves, instead of waiting on federal databases that can take a long time to come back."
+        },
+        {
+          "speaker": "B",
+          "text": "On the brighter side, the Post tells the story of a PhD student, Nolan Koblischke, who used Claude to find a possible dwarf planet in telescope data in about five hours. He credits the model with talking him out of giving up partway through."
+        },
+        {
+          "speaker": "A",
+          "text": "WIRED's Reece Rogers tried Google's new Nano Banana three image model, and says the big step is control: lighting, layers, and precise edits to text inside an image."
+        },
+        {
+          "speaker": "B",
+          "text": "And Google DeepMind has hired Johnnie Manzari, a former Apple designer who worked on the iPhone camera. WIRED says he believes AI image tools have to move beyond typing a text prompt."
+        },
+        {
+          "speaker": "A",
+          "text": "One more that's a little lighter. WIRED's Kate Taylor looks at whether AI agents respond better to warmth and encouragement, right down to telling them you love them."
+        },
+        {
+          "speaker": "B",
+          "text": "And the Times has a piece on young people's fear of becoming obsolete because of AI. Some are calling it FOBO."
+        }
+      ]
+    },
+    {
+      "id": "finance-themes",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Now finance, and three themes. First, AI wealth. The people who got rich at the AI labs are starting to decide what to do with that money."
+        },
+        {
+          "speaker": "B",
+          "text": "Second, a few big company moves, in energy and in the cloud."
+        },
+        {
+          "speaker": "A",
+          "text": "And third, the wider economy. Fisher Investments' weekly commentary takes a fairly calm view, while household costs are still on people's minds."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "The Washington Post reports that staff at Anthropic and OpenAI have together pledged to give away hundreds of billions of dollars. Many of them are tied to the effective altruism movement, and new advisory firms are springing up to help them give it away."
+        },
+        {
+          "speaker": "A",
+          "text": "Investors watching Nvidia have a new risk to weigh. If Washington tightens export enforcement after this week's hearing, China sales could come under more pressure. That's a question to watch, not a prediction."
+        },
+        {
+          "speaker": "B",
+          "text": "In energy, the Times reports BP is selling the last of its North Sea businesses, closing a long chapter for the company in British waters."
+        },
+        {
+          "speaker": "A",
+          "text": "And Microsoft says the problems its Azure cloud has had since Sunday do not appear to be a security breach. For businesses that run on Azure, the question now is how quickly service returns to normal."
+        },
+        {
+          "speaker": "B",
+          "text": "For a broader view, Fisher Investments' latest weekly note leans steady. In general it argues that many of the worries in the headlines matter less to markets than people fear."
+        },
+        {
+          "speaker": "A",
+          "text": "Closer to home, the Post has a list of retirement costs people tend to underestimate. It's a useful reminder to test a retirement budget against real spending, not just a rule of thumb."
+        },
+        {
+          "speaker": "B",
+          "text": "And one from the farm. The Post looks at why American cows are producing less milk, with the climate part of the story, and says it's costing the dairy business hundreds of millions of dollars."
+        },
+        {
+          "speaker": "A",
+          "text": "As always, this is general commentary, not investment advice."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "That's the daily briefing. Sources today: WIRED, The Washington Post, The New York Times and Fisher Investments."
+        },
+        {
+          "speaker": "A",
+          "text": "This week, watch Commerce Secretary Lutnick's testimony on Thursday for any word on chip export enforcement, and any news out of today's meeting in Miami."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm Michael."
+        },
+        {
+          "speaker": "A",
+          "text": "And I'm Ava. Thanks for listening, and have a good Monday."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "WIRED",
+      "url": ""
+    },
+    {
+      "name": "The Washington Post",
+      "url": ""
+    },
+    {
+      "name": "The New York Times",
+      "url": ""
+    },
+    {
+      "name": "Fisher Investments",
+      "url": ""
+    }
+  ]
+}
