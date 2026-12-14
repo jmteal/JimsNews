@@ -32,16 +32,16 @@ jobs:
           PR: ${{ github.event.pull_request.number }}
         run: |
           gh api "repos/$GITHUB_REPOSITORY/pulls/$PR/files" --paginate \
-            --jq '.[] | [.status, .filename] | @tsv' > files.tsv
-          cat files.tsv
+            --jq '.[] | [.status, .filename] | @tsv' > "$RUNNER_TEMP/files.tsv"
+          cat "$RUNNER_TEMP/files.tsv"
           ok=true
           while IFS=$'\t' read -r status name; do
             case "$status" in added|modified) ;; *) echo "Not allowed: $status $name"; ok=false ;; esac
             if ! [[ "$name" =~ ^scripts/[0-9]{4}-[0-9]{2}-[0-9]{2}-[a-z0-9-]+\.json$ ]]; then
               echo "Not a script file: $name"; ok=false
             fi
-          done < files.tsv
-          [ -s files.tsv ] || ok=false
+          done < "$RUNNER_TEMP/files.tsv"
+          [ -s "$RUNNER_TEMP/files.tsv" ] || ok=false
           echo "ok=$ok" >> "$GITHUB_OUTPUT"
 
       - name: Check out the pull request
@@ -53,7 +53,7 @@ jobs:
       - name: Validate scripts
         if: steps.files.outputs.ok == 'true'
         run: |
-          cut -f2 files.tsv > names.txt
+          cut -f2 "$RUNNER_TEMP/files.tsv" > names.txt
           python3 -I - names.txt <<'PY'
           import json, re, sys
           need = {"schema", "date", "feed", "guid", "title", "description",
