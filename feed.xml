@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Daily Briefing, December 14, 2026</title>
+      <description>Nvidia's China chip sales under scrutiny, AI in policing, a dwarf planet found with Claude, new AI image tools, AI wealth turning to philanthropy, and a calm weekly read on the economy. Sources: WIRED, The Washington Post, The New York Times, Fisher Investments.</description>
+      <pubDate>Mon, 14 Dec 2026 11:20:42 -0800</pubDate>
+      <guid isPermaLink="false">daily-2026-12-14</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2026-12-14.mp3" length="5346940" type="audio/mpeg"/>
+      <itunes:duration>00:05:34</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Daily Briefing, December 11, 2026</title>
       <description>Anthropic raises its own risk rating, Washington edges closer to the AI labs, a fifty billion dollar data center vote in Arizona, AI revenue forecasts against financing strain, and what AI is doing to entry-level jobs. Sources: Anthropic, Axios, The Deep View, TLDR, WIRED, Fortune, TechCrunch, Epoch AI, Google, Fidelity Viewpoints.</description>
       <pubDate>Fri, 11 Dec 2026 09:06:47 -0800</pubDate>
