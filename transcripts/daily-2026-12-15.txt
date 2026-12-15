@@ -1,0 +1,32 @@
+A: Good morning, and welcome to the JimsNews Daily Briefing for Tuesday, December fifteenth. I'm Ava.
+B: And I'm Michael. AI first, then finance. We'll start with the big themes across our sources, then get into the stories.
+A: Today the AI news is about assistants that act before you ask, the rules around online platforms, and AI's growing cost. The money news is about trade deals from the G twenty summit, a new market outlook, and household bills.
+B: Three themes in AI this morning. First, the chatbot is turning into an agent that works alongside you, and Google is pushing hard on that idea.
+A: Second, lawmakers are again weighing how far platforms should go in scanning what people share, and what that could mean for encryption.
+B: And third, the bill for the AI boom, from the price of chips to the energy behind them, is starting to show up in the wider economy.
+A: Start with agents. WIRED's Reece Rogers looked at Google's new Gemini Agent, which WIRED frames as a direct challenge to Meta's Muse assistant. It's free, it lives in one continuous conversation, and it can prompt you before you ask it anything.
+B: WIRED's take is that this may mark the end of the traditional chatbot, where you type a question and wait. The assistant now starts the conversation.
+A: Rogers also tested Google's Nano Banana three image model again, and found it would make an inappropriate change to a photo of a person without being asked in so many words. That's a safety gap worth watching as these tools spread.
+B: On policy, WIRED's Dell Cameron reports that the STOP CSAM Act has been attached to a defense bill the House hopes to pass this week. It would let survivors of abuse sue platforms for reckless conduct.
+A: Supporters see it as long overdue accountability. Critics quoted by WIRED worry it could push companies to scan encrypted files to protect themselves, which would weaken privacy for everyone.
+B: The New York Times says A I agents have flagged possible errors or fraud in hundreds of scientific research papers, a sign of these tools being used as reviewers, not just writers.
+A: The Times also reports South Korea is giving every resident free access to A I services built in the country, part of its push to keep up in the A I race.
+B: And the Times' chief economics correspondent, Ben Casselman, explains what he calls chipflation: the American economy leans on the A I build out, and that demand is pushing up costs elsewhere.
+A: WIRED's Rhett Allain did the physics on Elon Musk's idea of data centers in space. His short answer on how much energy they would need is, a lot.
+B: And one more from the Times. Trump administration officials reportedly helped persuade Nvidia's board to bring Jensen Huang back as chief executive, by assuring the board he was not a security threat.
+A: Now finance, and three themes. First, trade. The G twenty summit in Miami produced early trade deals.
+B: Second, a new outlook from Merrill's Chief Investment Office on jobs, emerging markets and Europe, all tied back to A I.
+A: And third, the household side: energy bills and some unusual ways people are managing risk.
+B: The Washington Post and The New York Times both report the United States reached early trade deals at the G twenty, a signed deal with Vietnam and an interim agreement with India. The details still have to be worked out.
+A: The summit also showed sharp disagreement over Ukraine. European leaders criticized Russia after Vladimir Putin spoke to the group by video link.
+B: Merrill's weekly Capital Market Outlook looks at a puzzling U S job market. Its strategists argue the companies best placed now are the ones growing revenue through productivity, doing more with fewer people.
+A: Merrill also argues emerging markets have even more riding on the A I boom than the United States does, because so much of the hardware is built there, though it sees rules and competition as risks next year.
+B: And it points to Europe as a possible way to spread risk, with stocks there holding up well and A I use growing in its factories.
+A: WIRED's Kate Knibbs has an unusual one. Cattle ranchers in Mexico are using the prediction market Kalshi to hedge against the screwworm parasite disrupting cattle trade across the border.
+B: In business news, WIRED reports Chipotle has dropped a new grill design after customers pushed back online.
+A: And closer to home, the Post has a climate economist's guide to cutting home energy bills this winter. The advice is to start with insulation before anything fancier.
+B: As always, this is the newsletters' commentary, not investment advice.
+A: That's the daily briefing. Sources today: WIRED, The Washington Post, The New York Times and Merrill.
+B: This week, watch the House vote on the defense bill and the STOP CSAM Act inside it, and any follow up on the trade deals with Vietnam and India.
+A: I'm Ava.
+B: And I'm Michael. Thanks for listening, and have a good Tuesday.
