@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Daily Briefing, December 16, 2026</title>
+      <description>Meta's data center targets, Mira Murati on Thinking Machines, A I at the G20, a US and Argentina technology deal, college students working at A I startups, G20 trade pacts, the US and China trade truce, and year-end money moves. Sources: WIRED, The New York Times, The Washington Post, The AI Break.</description>
+      <pubDate>Wed, 16 Dec 2026 12:31:44 -0800</pubDate>
+      <guid isPermaLink="false">daily-2026-12-16</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2026-12-16.mp3" length="5018236" type="audio/mpeg"/>
+      <itunes:duration>00:05:14</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Daily Briefing, December 15, 2026</title>
       <description>Google's Gemini Agent and the end of the classic chatbot, the STOP CSAM Act and encryption, chipflation, early trade deals at the G20, Merrill's outlook on jobs, emerging markets and Europe, and cutting winter energy bills. Sources: WIRED, The Washington Post, The New York Times, Merrill.</description>
       <pubDate>Tue, 15 Dec 2026 08:06:19 -0800</pubDate>

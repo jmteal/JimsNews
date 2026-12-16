@@ -1,0 +1,31 @@
+A: Good morning, and welcome to the JimsNews Daily Briefing for Wednesday, December sixteenth. I'm Ava.
+B: And I'm Michael. A I first, then finance. We'll start with the big themes across our sources, then get into the stories.
+A: Today the A I news is about building enough computing power, a new kind of A I lab, and how governments talk about the technology. The money news is about trade after the G twenty summit and planning for the new year.
+B: Three themes in A I this morning. First, the race for computing capacity is proving harder than the big companies planned.
+A: Second, the challengers to OpenAI are scaling back their ambitions on money while betting on open models.
+B: And third, A I is now a fixture of diplomacy and of career choices, from the G twenty to college campuses.
+A: Start with capacity. WIRED's Paresh Dave reports that internal documents suggest Meta will fall short of one of its computing capacity targets for twenty twenty-six.
+B: WIRED also reports that an influx of former Amazon executives has left some Meta employees on edge. So the data center push is off to what WIRED calls a rocky start.
+A: It's a reminder that money alone doesn't build data centers. Power, sites, equipment and people all have to line up.
+B: Next, WIRED's Steven Levy interviewed Mira Murati, the cofounder of Thinking Machines Lab. She talks about building an open-weight A I company to compete with OpenAI, her former employer.
+A: WIRED says her startup's latest fundraising goals are humbler than before. And she pushes back on how she's portrayed in a new Hollywood film, telling WIRED she didn't betray anyone.
+B: At the G twenty summit, The New York Times says A I was meant to be a key topic, but the joint statement on it was mild and focused on the technology's economic potential.
+A: The Times also notes Vladimir Putin, speaking by video, urged caution about the risks of A I before signing off.
+B: Separately, WIRED reports the United States and Argentina signed what they call a Technology Prosperity Deal. It covers A I, critical minerals and space, including U S funding for a major A I project in Argentina.
+A: On cars, WIRED reports Tesla's driver assistance has been approved in Europe, under a new name. What Tesla calls Full Self-Driving, Supervised, will be called Assisted Driving there, since it can't drive itself.
+B: And The New York Times profiles what it calls vibeschoolers. These are college students who skip classes to work full time at A I startups in the Bay Area, then fly back to campus for exams.
+A: One student the Times followed spends under two hours a week on schoolwork and the rest designing A I chips.
+B: Finally, a practical tip from The AI Break. When you're overloaded, paste your to-do list into a chatbot and ask for the smallest next step you can do in five minutes, the simplest order to work in, and the one thing to skip today.
+A: Now finance, and two themes. First, trade. The G twenty produced a few deals, but the biggest question, China, is still open.
+B: Second, the calendar. With two weeks left in the year, there's still time to tidy up your finances before twenty twenty-seven.
+B: The New York Times says the summit produced deals, but not many. President Trump signed trade pacts with India and Vietnam, though some of the details seem only to set up more negotiations.
+A: The bigger item is China. The Times reports the United States and China did not announce an extension of their trade truce, which is set to expire next month. That's a date markets will be watching.
+B: Talks with Canada on trade relief are still not finished either. The Times describes them as stuck at the five-yard line.
+A: One more note from the summit. Italy's prime minister, Giorgia Meloni, said Russia's war has depressed global growth by pushing up energy costs for families around the world.
+B: The Times also describes a busy scene of investors, developers and tech leaders meeting around Miami during the summit, which some see as a sign of the city's rising role in finance.
+A: And for your own planning, The Washington Post's newsletter points to a guide on six year-end financial moves to make for a more successful twenty twenty-seven. It's worth a look before the holidays get busy.
+B: As always, this is the newsletters' commentary, not investment advice.
+A: That's the daily briefing. Sources today: WIRED, The New York Times, The Washington Post and The AI Break.
+B: This week, watch for any word on the U S and China trade truce before it runs out, and for more on how fast the big tech companies can add computing power.
+A: I'm Ava.
+B: And I'm Michael. Thanks for listening, and have a good Wednesday.
