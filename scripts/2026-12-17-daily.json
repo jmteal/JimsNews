@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "feed": "daily",
+  "guid": "daily-2026-12-17",
+  "title": "JimsNews Daily Briefing, December 17, 2026",
+  "description": "Commerce Secretary Howard Lutnick's Senate hearing on Nvidia A I chips reaching China, a Times investigation into Nvidia's lobbying, A I-powered cybercrime, Google's settlement letting students search without A I, proactive A I agents, A I in couples therapy, fake A I celebrity gossip, America's new role as Cuba's biggest trading partner, a ban on Chinese car imports, a record European fine for TikTok, New York City's new Amazon delivery rules, record-slow population growth, and tips on electricity bills.",
+  "voices": {
+    "A": {
+      "name": "Ava",
+      "voice": "af_heart"
+    },
+    "B": {
+      "name": "Michael",
+      "voice": "am_michael"
+    }
+  },
+  "speed": 1.0,
+  "pause_ms": {
+    "turn": 350,
+    "segment": 900
+  },
+  "sources": [
+    "The New York Times",
+    "The Washington Post",
+    "WIRED"
+  ],
+  "segments": [
+    {
+      "id": "open",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, and welcome to the JimsNews Daily Briefing for Thursday, December seventeenth."
+        },
+        {
+          "speaker": "B",
+          "text": "A I first, then finance. We'll start with the big themes across our sources, then get into the stories."
+        },
+        {
+          "speaker": "A",
+          "text": "Today the A I news is about Nvidia's chips reaching China, A I in the hands of hackers, and agents that act before you ask. The money news is about trade, new rules for big tech, and the slowest population growth on record."
+        }
+      ]
+    },
+    {
+      "id": "ai-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Three themes in A I this morning. First, Washington is asking hard questions about how advanced A I chips ended up in China, and who let it happen."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, A I is a powerful tool for bad actors, from hackers breaking into hospitals to creators selling fake celebrity gossip."
+        },
+        {
+          "speaker": "B",
+          "text": "And third, A I keeps moving into everyday life, with agents that anticipate what people need, therapists using it with couples, and new limits on it for students."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Start with Nvidia. The New York Times reports Commerce Secretary Howard Lutnick was defiant and defensive in a Senate hearing on how Nvidia's prohibited A I chips reached China."
+        },
+        {
+          "speaker": "B",
+          "text": "The Times says Lutnick argued that Nvidia's chief executive, Jensen Huang, should not face charges, and deflected blame for the chip sales. He also told lawmakers he expects the woman at the center of the Nvidia scandal to be indicted soon, which the Times calls a highly unusual disclosure."
+        },
+        {
+          "speaker": "A",
+          "text": "Senators were sharp, including some from his own party. The Times reports Republican Senator John Kennedy of Louisiana told Lutnick he thinks the secretary is hurting the president and hurting his country."
+        },
+        {
+          "speaker": "B",
+          "text": "The Washington Post adds that former officials say Lutnick kept a tight grip over export controls, which is why his handling of Nvidia's exports sits at the center of the scandal."
+        },
+        {
+          "speaker": "A",
+          "text": "And a separate Times investigation finds that secretive lobbying by Nvidia led to major shifts in the Trump administration's A I policies."
+        },
+        {
+          "speaker": "B",
+          "text": "Next, cybercrime. The Morning from The New York Times says A I has revolutionized hacking. It helps criminals write code that breaks into systems, find sensitive information in huge piles of data, and draft ransom notes."
+        },
+        {
+          "speaker": "A",
+          "text": "Times reporters spoke with representatives of twenty-one hacking groups and describe disturbing attacks on hospitals, charities and schools. Experts say no one can block every breach, but people can cut their risk."
+        },
+        {
+          "speaker": "B",
+          "text": "On search, the Times reports Google agreed to a one billion dollar settlement with the Federal Trade Commission. As part of the deal, Google will let students search online without A I."
+        },
+        {
+          "speaker": "A",
+          "text": "Over at WIRED, Will Knight writes that A I agents are becoming extremely capable and proactive, starting to anticipate what their users need. He admits that scares him a little, and says the race is on to take control of them."
+        },
+        {
+          "speaker": "B",
+          "text": "WIRED also reports that a growing group of couples therapists believe that, with the right guidance, A I can help people work through relationship conflicts. WIRED notes the topic remains contentious."
+        },
+        {
+          "speaker": "A",
+          "text": "And a darker one from WIRED. Creators in Nigeria are posting fake A I celebrity gossip to cash in on rage clicks. One told WIRED he feels bad about it. Another said it's not his problem if people don't fact-check."
+        }
+      ]
+    },
+    {
+      "id": "finance-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Now finance, and three themes. First, trade is being used as a lever, from Cuba to Chinese cars."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, governments are writing tougher rules for big tech and e-commerce, and the fines are getting bigger."
+        },
+        {
+          "speaker": "B",
+          "text": "And third, a long-run economic signal. America's population is growing more slowly than ever."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The New York Times' Jack Nicas reports the United States is now Cuba's sole source of outside fuel and, for the first time since the nineteen fifty-nine revolution, its biggest trading partner."
+        },
+        {
+          "speaker": "B",
+          "text": "Through October, the Times says, American exports to Cuba doubled to a record one point three billion dollars, while other countries pulled back under threat of sanctions and tariffs. Private grocers have opened, but the Cuban peso has collapsed and most Cubans can't afford what's on the shelves."
+        },
+        {
+          "speaker": "A",
+          "text": "On China, the Times reports Congress passed a bill that would ban imports of Chinese cars through twenty forty-two."
+        },
+        {
+          "speaker": "B",
+          "text": "In Europe, the Times reports the European Union fined TikTok a record two billion dollars for neglecting the harmful impact of its app's addictive design. It's the largest penalty yet under the bloc's online protection law."
+        },
+        {
+          "speaker": "A",
+          "text": "Closer to home, the Times reports New York City passed a first-of-its-kind bill setting new rules for Amazon deliveries and limiting the company's reliance on outside contractors. It's a win for Mayor Zohran Mamdani."
+        },
+        {
+          "speaker": "B",
+          "text": "Now the population numbers. Citing the Census Bureau, the Times reports the country grew at the slowest rate in its history in the year ending July first."
+        },
+        {
+          "speaker": "A",
+          "text": "The Times says the administration's immigration crackdown drove the low number, and for the first time since the nineteen thirties, more people left than arrived. The Census Bureau had expected immigration to keep the population growing through twenty eighty."
+        },
+        {
+          "speaker": "B",
+          "text": "For household budgets, The Washington Post points to an easy way to lower your electricity bill, plus a column on what happens to electric vehicle batteries after they die."
+        },
+        {
+          "speaker": "A",
+          "text": "As always, this is the newsletters' commentary, not investment advice."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "That's the daily briefing. Sources today: The New York Times, The Washington Post and WIRED."
+        },
+        {
+          "speaker": "A",
+          "text": "Coming up, watch for any indictment in the Nvidia chip case, and for whether Washington tightens its rules on A I chip exports."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks for listening, and have a good Thursday."
+        }
+      ]
+    }
+  ]
+}
