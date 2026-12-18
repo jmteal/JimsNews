@@ -9,6 +9,22 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Daily Briefing, December 18, 2026</title>
+      <description>Fallout from Commerce Secretary Howard Lutnick's Senate testimony on Nvidia chips reaching China, A I insiders who want to audit frontier labs with A I agents, Anthropic's one hundred million dollar biology program, A I and science fraud, fears that A I could break encryption, security clearances for A I researchers, a creator who blames A I for falling income, a ban on Chinese car sales, Iran's use of gold to dodge sanctions, record-slow population growth, Amazon's fight over New York delivery rules, Elizabeth Holmes's new legal bid, a fusion startup's public plans, and a box office showdown. Sources: The New York Times, The Washington Post, WIRED.</description>
+      <pubDate>Fri, 18 Dec 2026 08:32:12 -0800</pubDate>
+      <guid isPermaLink="false">daily-2026-12-18</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2026-12-18.mp3" length="6702460" type="audio/mpeg"/>
+      <itunes:duration>00:06:59</itunes:duration>
+    </item>
+    <item>
+      <title>JimsNews Daily Briefing, December 17, 2026</title>
+      <description>Commerce Secretary Howard Lutnick's Senate hearing on Nvidia A I chips reaching China, a Times investigation into Nvidia's lobbying, A I-powered cybercrime, Google's settlement letting students search without A I, proactive A I agents, A I in couples therapy, fake A I celebrity gossip, America's new role as Cuba's biggest trading partner, a ban on Chinese car imports, a record European fine for TikTok, New York City's new Amazon delivery rules, record-slow population growth, and tips on electricity bills. Sources: The New York Times, The Washington Post, WIRED.</description>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 -0800</pubDate>
+      <guid isPermaLink="false">daily-2026-12-17</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2026-12-17.mp3" length="5870716" type="audio/mpeg"/>
+      <itunes:duration>00:06:07</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Daily Briefing, December 16, 2026</title>
       <description>Meta's data center targets, Mira Murati on Thinking Machines, A I at the G20, a US and Argentina technology deal, college students working at A I startups, G20 trade pacts, the US and China trade truce, and year-end money moves. Sources: WIRED, The New York Times, The Washington Post, The AI Break.</description>
       <pubDate>Wed, 16 Dec 2026 12:31:44 -0800</pubDate>
