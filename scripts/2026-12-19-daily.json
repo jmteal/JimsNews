@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "date": "2026-12-19",
+  "feed": "daily",
+  "guid": "daily-2026-12-19",
+  "title": "JimsNews Daily Briefing, December 19, 2026",
+  "description": "Nvidia's board letter to Congress, a proposed kill switch for A I chips, F A A officials pushing A I into air traffic control, a Dune-inspired case against A I weapons, Mistral's cheaper open-weight models, ChatGPT in a court case over an attack on Rihanna's home, Congress's first long-term farm bill in nearly a decade, a Times analysis of medical-bill arbitration, layoffs at the Guggenheim, and a soldier acquitted of most charges in a betting case.",
+  "voices": {
+    "A": {
+      "name": "Ava",
+      "voice": "af_heart"
+    },
+    "B": {
+      "name": "Michael",
+      "voice": "am_michael"
+    }
+  },
+  "speed": 1.0,
+  "pause_ms": {
+    "turn": 350,
+    "segment": 900
+  },
+  "sources": [
+    {
+      "name": "The New York Times",
+      "url": ""
+    },
+    {
+      "name": "WIRED",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "open",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, and welcome to the JimsNews Daily Briefing for Saturday, December nineteenth."
+        },
+        {
+          "speaker": "B",
+          "text": "A I first, then finance. We'll start with the big themes across our sources, then get into the stories."
+        },
+        {
+          "speaker": "A",
+          "text": "Today the A I news is about new turns in the Nvidia chip scandal, A I moving into jobs where safety is on the line, and price competition among A I models. The money news is about farm policy, the cost of medical bills, and institutions under financial strain."
+        }
+      ]
+    },
+    {
+      "id": "ai-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Three themes in A I this morning. First, the Nvidia chip scandal keeps raising new questions, from what Nvidia's board told Congress to whether chips should come with a kill switch."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, A I is being pitched for jobs where mistakes can cost lives, from air traffic control to the battlefield."
+        },
+        {
+          "speaker": "B",
+          "text": "And third, competition among A I models is turning to price, with a European lab betting that cheaper can beat more powerful."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Start with Nvidia. The Morning from The New York Times says that in a letter to Congress, Nvidia's board said it consulted the director of national intelligence and the Treasury secretary before reinstating Jensen Huang."
+        },
+        {
+          "speaker": "B",
+          "text": "That letter follows Thursday's Senate hearing, where, as we reported yesterday, Commerce Secretary Howard Lutnick blamed others in the administration for advanced Nvidia chips reaching China. The Times says the Senate Banking Committee wants Nvidia's board to testify early next year."
+        },
+        {
+          "speaker": "A",
+          "text": "One proposed fix is drawing fire. WIRED's Lauren Goode reports the United States government is considering a mandate that would permanently disable A I chips if they cross into blacklisted territories."
+        },
+        {
+          "speaker": "B",
+          "text": "WIRED says security experts see that kind of kill switch as a security nightmare, and Nvidia hates the idea too."
+        },
+        {
+          "speaker": "A",
+          "text": "Now to A I in the control tower. The Times reports officials at the Federal Aviation Administration are privately pushing for A I to take over some air traffic duties."
+        },
+        {
+          "speaker": "B",
+          "text": "The Times says that in a recent meeting with air traffic leaders, a senior F A A official described an initiative to use human controllers only by exception when overseeing high-altitude aircraft."
+        },
+        {
+          "speaker": "A",
+          "text": "And The Morning reports the head of the F A A is pushing for A I to replace many human air traffic controllers, according to officials."
+        },
+        {
+          "speaker": "B",
+          "text": "A I and warfare get a pop culture lens. With Dune Part Three in theaters, WIRED's Jonathan Bratten notes Frank Herbert's novels take place in a universe where thinking machines are banned. He argues the Dune universe hates A I weapons, and so should we."
+        },
+        {
+          "speaker": "A",
+          "text": "On the business side, WIRED's Joel Khalili reports the French lab Mistral has released new open-weight A I models. They aren't as powerful as Chinese offerings."
+        },
+        {
+          "speaker": "B",
+          "text": "But WIRED says Mistral believes the price point makes up for that, and that the models are cheap enough to leapfrog China's."
+        },
+        {
+          "speaker": "A",
+          "text": "And a darker note. The Times reports court records show a woman accused of firing a semiautomatic weapon at Rihanna's home this year consulted ChatGPT as she planned the attack."
+        }
+      ]
+    },
+    {
+      "id": "finance-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Now finance, and three themes. First, Washington is reshaping farm and food spending with its first long-term farm bill in years."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, the cost of health care, where a Times analysis finds the system for settling medical bills tilts toward higher charges."
+        },
+        {
+          "speaker": "B",
+          "text": "And third, financial strain and accountability, from a major museum's layoffs to a soldier's bets on a world event."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The Times reports Congress cleared its first long-term farm bill in nearly a decade. Lawmakers struck a bipartisan deal that includes increased price guarantees for farmers."
+        },
+        {
+          "speaker": "B",
+          "text": "The Times says the bill also includes a two-year pause on food stamp cuts that stemmed from President Trump's tax legislation."
+        },
+        {
+          "speaker": "A",
+          "text": "In health care, The Morning says arbitration firms make billions settling medical-bill disputes between doctors and insurers. A Times analysis of two million cases finds they ignore federal rules and systematically favor the doctors."
+        },
+        {
+          "speaker": "B",
+          "text": "The Times says arbitrators sided with doctors even when they asked to bill twenty, fifty or a hundred times what the insurer offered. Approved bills included a two point six million dollar doctor's visit and an ankle X-ray of more than seventy-three thousand dollars."
+        },
+        {
+          "speaker": "A",
+          "text": "In the nonprofit world, the Times reports the Guggenheim Museum is cutting nearly fourteen percent of its New York staff, or thirty-six people. The museum faces precarious finances despite opening a one billion dollar complex in Abu Dhabi."
+        },
+        {
+          "speaker": "B",
+          "text": "And on betting and inside information, the Times reports a United States Special Forces officer accused of betting on Nicolás Maduro's ouster from Venezuela was acquitted of most charges. He argued he used public information, not classified briefings."
+        },
+        {
+          "speaker": "A",
+          "text": "As always, this is the newsletters' commentary, not investment advice."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "That's the daily briefing. Sources today: The New York Times and WIRED."
+        },
+        {
+          "speaker": "A",
+          "text": "Coming up, watch for the Senate Banking Committee's hearings with Nvidia's board early next year, and for the indictment in the chip case that Lutnick says he expects soon."
+        },
+        {
+          "speaker": "B",
+          "text": "Also keep an eye on whether the chip kill switch idea and the F A A's push for A I in air traffic control move forward."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks for listening, and have a good Saturday and a great rest of the weekend."
+        }
+      ]
+    }
+  ]
+}
