@@ -1,0 +1,31 @@
+A: Good morning, and welcome to the JimsNews Daily Briefing for Saturday, December nineteenth.
+B: A I first, then finance. We'll start with the big themes across our sources, then get into the stories.
+A: Today the A I news is about new turns in the Nvidia chip scandal, A I moving into jobs where safety is on the line, and price competition among A I models. The money news is about farm policy, the cost of medical bills, and institutions under financial strain.
+B: Three themes in A I this morning. First, the Nvidia chip scandal keeps raising new questions, from what Nvidia's board told Congress to whether chips should come with a kill switch.
+A: Second, A I is being pitched for jobs where mistakes can cost lives, from air traffic control to the battlefield.
+B: And third, competition among A I models is turning to price, with a European lab betting that cheaper can beat more powerful.
+A: Start with Nvidia. The Morning from The New York Times says that in a letter to Congress, Nvidia's board said it consulted the director of national intelligence and the Treasury secretary before reinstating Jensen Huang.
+B: That letter follows Thursday's Senate hearing, where, as we reported yesterday, Commerce Secretary Howard Lutnick blamed others in the administration for advanced Nvidia chips reaching China. The Times says the Senate Banking Committee wants Nvidia's board to testify early next year.
+A: One proposed fix is drawing fire. WIRED's Lauren Goode reports the United States government is considering a mandate that would permanently disable A I chips if they cross into blacklisted territories.
+B: WIRED says security experts see that kind of kill switch as a security nightmare, and Nvidia hates the idea too.
+A: Now to A I in the control tower. The Times reports officials at the Federal Aviation Administration are privately pushing for A I to take over some air traffic duties.
+B: The Times says that in a recent meeting with air traffic leaders, a senior F A A official described an initiative to use human controllers only by exception when overseeing high-altitude aircraft.
+A: And The Morning reports the head of the F A A is pushing for A I to replace many human air traffic controllers, according to officials.
+B: A I and warfare get a pop culture lens. With Dune Part Three in theaters, WIRED's Jonathan Bratten notes Frank Herbert's novels take place in a universe where thinking machines are banned. He argues the Dune universe hates A I weapons, and so should we.
+A: On the business side, WIRED's Joel Khalili reports the French lab Mistral has released new open-weight A I models. They aren't as powerful as Chinese offerings.
+B: But WIRED says Mistral believes the price point makes up for that, and that the models are cheap enough to leapfrog China's.
+A: And a darker note. The Times reports court records show a woman accused of firing a semiautomatic weapon at Rihanna's home this year consulted ChatGPT as she planned the attack.
+B: Now finance, and three themes. First, Washington is reshaping farm and food spending with its first long-term farm bill in years.
+A: Second, the cost of health care, where a Times analysis finds the system for settling medical bills tilts toward higher charges.
+B: And third, financial strain and accountability, from a major museum's layoffs to a soldier's bets on a world event.
+A: The Times reports Congress cleared its first long-term farm bill in nearly a decade. Lawmakers struck a bipartisan deal that includes increased price guarantees for farmers.
+B: The Times says the bill also includes a two-year pause on food stamp cuts that stemmed from President Trump's tax legislation.
+A: In health care, The Morning says arbitration firms make billions settling medical-bill disputes between doctors and insurers. A Times analysis of two million cases finds they ignore federal rules and systematically favor the doctors.
+B: The Times says arbitrators sided with doctors even when they asked to bill twenty, fifty or a hundred times what the insurer offered. Approved bills included a two point six million dollar doctor's visit and an ankle X-ray of more than seventy-three thousand dollars.
+A: In the nonprofit world, the Times reports the Guggenheim Museum is cutting nearly fourteen percent of its New York staff, or thirty-six people. The museum faces precarious finances despite opening a one billion dollar complex in Abu Dhabi.
+B: And on betting and inside information, the Times reports a United States Special Forces officer accused of betting on Nicolás Maduro's ouster from Venezuela was acquitted of most charges. He argued he used public information, not classified briefings.
+A: As always, this is the newsletters' commentary, not investment advice.
+B: That's the daily briefing. Sources today: The New York Times and WIRED.
+A: Coming up, watch for the Senate Banking Committee's hearings with Nvidia's board early next year, and for the indictment in the chip case that Lutnick says he expects soon.
+B: Also keep an eye on whether the chip kill switch idea and the F A A's push for A I in air traffic control move forward.
+A: Thanks for listening, and have a good Saturday and a great rest of the weekend.
