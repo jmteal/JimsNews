@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "date": "2026-12-20",
+  "feed": "daily",
+  "guid": "daily-2026-12-20",
+  "title": "JimsNews Daily Briefing, December 20, 2026",
+  "description": "A Washington Post opinion piece on what a nineteen fifties medical tragedy can teach A I, WIRED's look back at the Sad Wives of A I, a record two billion dollar European fine against TikTok for addictive design, Megan McArdle on why Christmas spending makes no economic sense, the Times on Advent's two point six billion dollar industry, and a case for ending stadium subsidies.",
+  "voices": {
+    "A": {
+      "name": "Ava",
+      "voice": "af_heart"
+    },
+    "B": {
+      "name": "Michael",
+      "voice": "am_michael"
+    }
+  },
+  "speed": 1.0,
+  "pause_ms": {
+    "turn": 350,
+    "segment": 900
+  },
+  "sources": [
+    {
+      "name": "WIRED",
+      "url": ""
+    },
+    {
+      "name": "The Washington Post",
+      "url": ""
+    },
+    {
+      "name": "The New York Times",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "open",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, and welcome to the JimsNews Daily Briefing for Sunday, December twentieth."
+        },
+        {
+          "speaker": "B",
+          "text": "A I first, then finance. We'll start with the big themes across our sources, then get into the stories."
+        },
+        {
+          "speaker": "A",
+          "text": "It's a lighter Sunday. The A I news is about lessons A I can take from medicine, and the strain A I can put on home life. The money news is about a record fine for TikTok, the economics of the holidays, and public money for stadiums."
+        }
+      ]
+    },
+    {
+      "id": "ai-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Two themes in A I this morning. First, how A I should be built safely, with one writer arguing that medicine already learned a hard lesson that A I still needs to learn."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, A I's personal toll, as WIRED revisits a story about what happens at home when men become obsessed with A I."
+        },
+        {
+          "speaker": "B",
+          "text": "It's a quiet weekend for A I news, so this part of the show is short."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The Washington Post's Week in Ideas newsletter features an opinion piece by Noubar Afeyan on what medicine can teach A I."
+        },
+        {
+          "speaker": "B",
+          "text": "His argument, going by the headline, is that a tragedy in the nineteen fifties taught the medical field a lesson, and that A I can still learn it."
+        },
+        {
+          "speaker": "A",
+          "text": "The newsletter offers only the headline, so the details of which tragedy, and which lesson, are in the full piece."
+        },
+        {
+          "speaker": "B",
+          "text": "It's one more voice in a growing debate over how much caution A I needs before it's trusted with high-stakes work."
+        },
+        {
+          "speaker": "A",
+          "text": "Now to A I at home. WIRED is resurfacing a piece from earlier this year by Alessandra Ram, called Meet the Sad Wives of A I."
+        },
+        {
+          "speaker": "B",
+          "text": "WIRED says it was first published in May. Its premise: men are obsessed with A I, and many of their wives absolutely hate it, and them."
+        },
+        {
+          "speaker": "A",
+          "text": "A reminder that the A I boom isn't only playing out in labs and markets. It's showing up at the kitchen table too."
+        }
+      ]
+    },
+    {
+      "id": "finance-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Now finance, and three themes. First, regulators are putting a price on how apps are designed, with a record fine against TikTok in Europe."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, the economics of the holidays, from whether Christmas spending makes sense to how Advent became big business."
+        },
+        {
+          "speaker": "B",
+          "text": "And third, public money and private sports, with a case for ending stadium subsidies."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "WIRED's Isabella Ward reports TikTok has been hit with a record two billion dollar fine for addictive design."
+        },
+        {
+          "speaker": "B",
+          "text": "WIRED says the European Commission found the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design."
+        },
+        {
+          "speaker": "A",
+          "text": "The Commission pointed in particular to the effect on minors and vulnerable adults, WIRED says."
+        },
+        {
+          "speaker": "B",
+          "text": "WIRED files this under business, and the size of the fine is the point: European regulators are attaching real money to how an app is built, not just what's posted on it."
+        },
+        {
+          "speaker": "A",
+          "text": "Now holiday economics. The Washington Post's Week in Ideas says that on the Reasonably Optimistic podcast, Megan McArdle explains why Christmas spending makes no economic sense."
+        },
+        {
+          "speaker": "B",
+          "text": "And The Morning from The New York Times asks how Advent, a season of spiritual reflection and preparation, spawned a two point six billion dollar industry."
+        },
+        {
+          "speaker": "A",
+          "text": "A fitting pair for the last week before Christmas: one questioning the spending, one tracing how a religious season became a market."
+        },
+        {
+          "speaker": "B",
+          "text": "Back to the Post's Week in Ideas, where Dominic Pino lays out how to end stadium subsidies forever."
+        },
+        {
+          "speaker": "A",
+          "text": "It's part of a long-running argument over whether cities and states should spend public money on private sports venues."
+        },
+        {
+          "speaker": "B",
+          "text": "As always, this is the newsletters' commentary, not investment advice."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That's the daily briefing. Sources today: WIRED, The Washington Post and The New York Times."
+        },
+        {
+          "speaker": "B",
+          "text": "Coming up, watch for how TikTok responds to the European Commission's record fine."
+        },
+        {
+          "speaker": "A",
+          "text": "And with Christmas five days away, watch for more debate over what all that holiday spending is really worth."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks for listening, and have a good Sunday and a great week ahead."
+        }
+      ]
+    }
+  ]
+}
