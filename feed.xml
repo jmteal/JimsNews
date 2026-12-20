@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Daily Briefing, December 20, 2026</title>
+      <description>A Washington Post opinion piece on what a nineteen fifties medical tragedy can teach A I, WIRED's look back at the Sad Wives of A I, a record two billion dollar European fine against TikTok for addictive design, Megan McArdle on why Christmas spending makes no economic sense, the Times on Advent's two point six billion dollar industry, and a case for ending stadium subsidies. Sources: WIRED, The Washington Post, The New York Times.</description>
+      <pubDate>Sun, 20 Dec 2026 07:00:49 -0800</pubDate>
+      <guid isPermaLink="false">daily-2026-12-20</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2026-12-20.mp3" length="3984892" type="audio/mpeg"/>
+      <itunes:duration>00:04:09</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Daily Briefing, December 19, 2026</title>
       <description>Nvidia's board letter to Congress, a proposed kill switch for A I chips, F A A officials pushing A I into air traffic control, a Dune-inspired case against A I weapons, Mistral's cheaper open-weight models, ChatGPT in a court case over an attack on Rihanna's home, Congress's first long-term farm bill in nearly a decade, a Times analysis of medical-bill arbitration, layoffs at the Guggenheim, and a soldier acquitted of most charges in a betting case. Sources: The New York Times, WIRED.</description>
       <pubDate>Sat, 19 Dec 2026 07:01:03 -0800</pubDate>
