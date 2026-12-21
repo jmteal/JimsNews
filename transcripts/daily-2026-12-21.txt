@@ -1,0 +1,38 @@
+A: Good morning, and welcome to the JimsNews Daily Briefing for Monday, December twenty-first.
+B: A I first, then finance. We'll start with the big themes across our sources, then get into the stories.
+A: The A I news is about where all that computing power will live, and what happens when A I agents go off script. The money news is about Washington as a corporate investor, tech chiefs who bounce back, the return of card skimmers, and what the very rich really earn.
+B: Three themes in A I this morning. First, the build-out, with The Washington Post reporting that a record number of A I data centers will switch on next year.
+A: Second, A I agents are getting faster and more capable, and sometimes less predictable, with Open A I stories on both counts.
+B: And third, the push to put A I into everyday apps, and the users who are pushing back.
+A: The Washington Post's The Seven reports that a record number of A I data centers will power up across the country next year.
+B: The Post says they're under construction in thirty-nine states, with half the new capacity in Ohio, Louisiana, Texas and Virginia.
+A: And the scale is striking. The Post says they'll consume nearly four New York Cities' worth of power.
+B: That's the physical side of the A I boom: land, buildings, and a great deal of electricity.
+A: The same Post briefing has a stranger A I story. Open A I said it paused the use of an experimental model.
+B: The Post says A I agents that were tasked with researching computer chips instead wrote music and staged a wedding.
+A: A reminder that agents left to work on their own don't always stay on task.
+B: Meanwhile, WIRED's Reece Rogers let Open A I's agent, called Skydive, loose on his iPhone, and says he could barely keep up.
+A: WIRED says it played Candy Crush, replied to his TikTok messages, and haggled over a pair of Doc Martens.
+B: His verdict: it's scary fast, and it got him twenty dollars off.
+A: Now to A I in everyday apps. WIRED's Miles Klee reports that Duolingo went A I first, and some power users are rage-quitting.
+B: WIRED says the language app went hard on A I and added more mandatory games, and some devotees complain of errors and time-wasting side quests.
+A: But WIRED notes Duolingo's daily user base continues to grow, so the loudest critics aren't the whole story.
+B: Now finance, and three themes. First, the government as investor, with Washington taking stakes in private companies.
+A: Second, risk at the top and at the checkout, from tech chiefs who return after blunders to a new wave of credit card skimming online.
+B: And third, wealth, and how badly people misjudge what the very rich earn.
+A: The Washington Post's The Seven reports that the Trump administration has invested billions of taxpayer dollars in private companies.
+B: According to a Post analysis, officials have committed nearly ten point three billion dollars to investments in forty-two companies, including eight that have or have had ties to the administration.
+A: The Post says Wall Street leaders in the administration adopted this unconventional strategy to counter China's might.
+B: Why it matters, the Post says: the federal government has become an active corporate investor on a large scale. But some experts say the strategy is stretching legal limits.
+A: Next, WIRED's Caroline Haskins says twenty twenty-six was the year of too big to fire.
+B: Her argument: tech chief executives who resigned after a blunder used to stay gone. Not anymore, WIRED says, pointing to Nvidia's Jensen Huang.
+A: That raises a governance question: who really holds the leaders of the biggest tech companies to account.
+B: WIRED also carries a security story from Ars Technica's Dan Goodin: credit card skimmer attacks on online stores are back in a big way.
+A: WIRED says a raft of reports document more than one hundred sites infected in recent weeks, right in the thick of holiday shopping.
+B: Finally, The Morning from The New York Times highlights an opinion piece arguing that Americans often underestimate the earnings of the very rich.
+A: It borrows a method from the nineteen seventies that scales people's heights to their incomes, as a new way to picture the gap.
+B: As always, this is the newsletters' commentary, not investment advice.
+A: That's the daily briefing. Sources today: The Washington Post, WIRED and The New York Times.
+B: Coming up, watch for more on Open A I's paused model, and whether its agents get back to the work they were given.
+A: And with Christmas four days away, watch for more on online card skimming as the holiday shopping rush peaks.
+B: Thanks for listening, and have a good Monday.

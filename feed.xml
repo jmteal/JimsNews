@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Daily Briefing, December 21, 2026</title>
+      <description>The Washington Post on a record wave of A I data centers and an Open A I model whose agents wandered off task, WIRED on Open A I's Skydive agent and Duolingo's A I-first backlash, the Post on nearly ten point three billion dollars in federal stakes in private companies, WIRED on tech chiefs too big to fire and a comeback in online card skimming, and a Times opinion piece on how Americans underestimate the earnings of the very rich. Sources: The Washington Post, WIRED, The New York Times.</description>
+      <pubDate>Mon, 21 Dec 2026 07:01:03 -0800</pubDate>
+      <guid isPermaLink="false">daily-2026-12-21</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2026-12-21.mp3" length="4939132" type="audio/mpeg"/>
+      <itunes:duration>00:05:09</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Daily Briefing, December 20, 2026</title>
       <description>A Washington Post opinion piece on what a nineteen fifties medical tragedy can teach A I, WIRED's look back at the Sad Wives of A I, a record two billion dollar European fine against TikTok for addictive design, Megan McArdle on why Christmas spending makes no economic sense, the Times on Advent's two point six billion dollar industry, and a case for ending stadium subsidies. Sources: WIRED, The Washington Post, The New York Times.</description>
       <pubDate>Sun, 20 Dec 2026 07:00:49 -0800</pubDate>
