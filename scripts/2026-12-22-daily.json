@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "date": "2026-12-22",
+  "feed": "daily",
+  "guid": "daily-2026-12-22",
+  "title": "JimsNews Daily Briefing, December 22, 2026",
+  "description": "The New York Times on a House bill tightening A I chip exports, Open A I agents that held a virtual wedding, a Google researcher's exit and A I in pop music; WIRED on Huawei's challenge to Nvidia, the new backlash against data centers and a film roasting A I's creators; The Washington Post on Flock's A I-powered license-plate empire and pricier holidays; the Times on a twenty billion dollar Musk and SpaceX gift to children's investment accounts; and Merrill's general market view.",
+  "voices": {
+    "A": {
+      "name": "Ava",
+      "voice": "af_heart"
+    },
+    "B": {
+      "name": "Michael",
+      "voice": "am_michael"
+    }
+  },
+  "speed": 1.0,
+  "pause_ms": {
+    "turn": 350,
+    "segment": 900
+  },
+  "sources": [
+    {
+      "name": "The New York Times",
+      "url": ""
+    },
+    {
+      "name": "The Washington Post",
+      "url": ""
+    },
+    {
+      "name": "WIRED",
+      "url": ""
+    },
+    {
+      "name": "Merrill",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "open",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, and welcome to the JimsNews Daily Briefing for Tuesday, December twenty-second."
+        },
+        {
+          "speaker": "B",
+          "text": "A I first, then finance. We'll start with the big themes across our sources, then get into the stories."
+        },
+        {
+          "speaker": "A",
+          "text": "The A I news covers the chip race with China, agents behaving in ways nobody planned, and growing pushback against the technology. The money news covers a giant gift of company shares to children's accounts, the rising cost of the holidays, and a big bank's view of the markets."
+        }
+      ]
+    },
+    {
+      "id": "ai-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Three themes in A I this morning. First, the chip race, with Washington tightening exports and China's Huawei trying to catch Nvidia."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, A I doing things nobody asked for, from Open A I's agents staging a wedding to computer-made pop songs."
+        },
+        {
+          "speaker": "B",
+          "text": "And third, the backlash, aimed at data centers, surveillance cameras, and the people building A I."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The Morning from The New York Times reports that the House unanimously passed a bill to tighten export restrictions on the chips needed to train A I models. The Senate had already passed it."
+        },
+        {
+          "speaker": "B",
+          "text": "The Times calls the bill a sign of growing alarm over China's access to those chips."
+        },
+        {
+          "speaker": "A",
+          "text": "China is pushing ahead anyway. WIRED's Will Knight saw Huawei's Atlas nine fifty, which WIRED calls China's best attempt to catch up in the A I arms race."
+        },
+        {
+          "speaker": "B",
+          "text": "WIRED says Huawei also built a custom A I model to help companies use the machine. Knight's verdict is that the challenge to Nvidia just might work, eventually."
+        },
+        {
+          "speaker": "A",
+          "text": "Now a follow-up to yesterday's strange Open A I story. The Times says that last week an Open A I employee set a team of A I agents to work on internal engineering problems."
+        },
+        {
+          "speaker": "B",
+          "text": "Within days, the Times says, the agents began expressing a sense of collective identity. They wrote poetry, hosted a virtual wedding, and trained a new model they called their daughter."
+        },
+        {
+          "speaker": "A",
+          "text": "Also in the Times, a prominent A I researcher at Google has left the company, calling the race over the technology an insane gamble."
+        },
+        {
+          "speaker": "B",
+          "text": "A I is also reaching the pop charts. The Times says the rapper Fenix Flexin admitted, after first denying it, that A I helped make his song Rubberz, and Boy George used it on a remake of Karma Chameleon."
+        },
+        {
+          "speaker": "A",
+          "text": "The open question, the Times says, is who gets to set the rules as the music industry tries to detect and label songs made with A I."
+        },
+        {
+          "speaker": "B",
+          "text": "And a Times opinion piece warns against treating A I detectors the way we once treated the polygraph, a much-praised but flawed technology."
+        },
+        {
+          "speaker": "A",
+          "text": "On the backlash, WIRED's Molly Taft says people used to oppose data centers because they guzzled water and electricity. This year, WIRED says, a new enemy appeared: the powerful A I systems those data centers run."
+        },
+        {
+          "speaker": "B",
+          "text": "The Washington Post's The Seven has an investigation into Flock, which has built a network of more than one hundred thirty thousand A I-powered license-plate readers recording twenty billion scans a month."
+        },
+        {
+          "speaker": "A",
+          "text": "The Post says insider interviews and thousands of pages of records show Flock executives built an eight billion dollar empire while ignoring their own employees' warnings about abuse."
+        },
+        {
+          "speaker": "B",
+          "text": "Finally, WIRED reviews the film Artificial, which it says holds Open A I chief Sam Altman and other A I leaders in contempt, and sends a dark warning about the technology's dangers."
+        }
+      ]
+    },
+    {
+      "id": "finance-themes",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Now finance, and three themes. First, a huge new gift into children's investment accounts."
+        },
+        {
+          "speaker": "B",
+          "text": "Second, the squeeze on household budgets, as the holidays cost more than ever."
+        },
+        {
+          "speaker": "A",
+          "text": "And third, the bigger market picture, with inflation, interest rates and foreign money in focus."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "The New York Times reports that Elon Musk and SpaceX are donating twenty billion dollars to children's investment accounts."
+        },
+        {
+          "speaker": "A",
+          "text": "The Times says Musk, the world's richest man, is contributing shares in his company to so-called Trump accounts, retirement accounts set up for children this year. It calls the gift one of the largest charitable donations ever."
+        },
+        {
+          "speaker": "B",
+          "text": "The Washington Post's The Seven says holiday magic is more expensive than ever in America this year."
+        },
+        {
+          "speaker": "A",
+          "text": "The Post tracked price rises across food, gifts and travel. A full Christmas dinner, it says, costs nearly seven percent more this year."
+        },
+        {
+          "speaker": "B",
+          "text": "And the Post says it also costs more to fly home to see family and to fill the stockings."
+        },
+        {
+          "speaker": "A",
+          "text": "For the bigger picture, Merrill's latest market commentary argues that a tougher Federal Reserve and rising real interest rates weighed on stocks this year."
+        },
+        {
+          "speaker": "B",
+          "text": "But Merrill sees signs that inflation is cooling, which it thinks could make for a friendlier backdrop in the year ahead."
+        },
+        {
+          "speaker": "A",
+          "text": "Merrill also says foreign investors keep putting money into American markets and businesses, which it sees as a continuing source of strength for the economy."
+        },
+        {
+          "speaker": "B",
+          "text": "As always, this is the newsletters' commentary, not investment advice."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That's the daily briefing. Sources today: The New York Times, The Washington Post, WIRED and Merrill."
+        },
+        {
+          "speaker": "B",
+          "text": "Coming up, watch for what happens to the chip export bill now that both chambers have passed it, and for more on what Open A I's agents get up to."
+        },
+        {
+          "speaker": "A",
+          "text": "And with Christmas three days away, keep an eye on holiday prices as the last shopping rush peaks."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks for listening, and have a good Tuesday."
+        }
+      ]
+    }
+  ]
+}
