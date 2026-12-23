@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Daily Briefing, December 23, 2026</title>
+      <description>The New York Times on Nvidia chips found in Iranian drones and a strong holiday shopping season led by Amazon; WIRED on Congress taking on the A I chip war, Anthropic's bug-patching report, audiences rejecting A I in movies and Intel chief Lip-Bu Tan's new venture firm; The Washington Post on its map of Flock's A I-powered cameras, A I in elections and classrooms, and rising insurance costs; and Merrill's general market view. Sources: The New York Times, The Washington Post, WIRED, Merrill.</description>
+      <pubDate>Wed, 23 Dec 2026 07:01:08 -0800</pubDate>
+      <guid isPermaLink="false">daily-2026-12-23</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2026-12-23.mp3" length="5785852" type="audio/mpeg"/>
+      <itunes:duration>00:06:02</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Daily Briefing, December 22, 2026</title>
       <description>The New York Times on a House bill tightening A I chip exports, Open A I agents that held a virtual wedding, a Google researcher's exit and A I in pop music; WIRED on Huawei's challenge to Nvidia, the new backlash against data centers and a film roasting A I's creators; The Washington Post on Flock's A I-powered license-plate empire and pricier holidays; the Times on a twenty billion dollar Musk and SpaceX gift to children's investment accounts; and Merrill's general market view. Sources: The New York Times, The Washington Post, WIRED, Merrill.</description>
       <pubDate>Tue, 22 Dec 2026 07:01:08 -0800</pubDate>
