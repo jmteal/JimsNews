@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "date": "2026-12-23",
+  "feed": "daily",
+  "guid": "daily-2026-12-23",
+  "title": "JimsNews Daily Briefing, December 23, 2026",
+  "description": "The New York Times on Nvidia chips found in Iranian drones and a strong holiday shopping season led by Amazon; WIRED on Congress taking on the A I chip war, Anthropic's bug-patching report, audiences rejecting A I in movies and Intel chief Lip-Bu Tan's new venture firm; The Washington Post on its map of Flock's A I-powered cameras, A I in elections and classrooms, and rising insurance costs; and Merrill's general market view.",
+  "voices": {
+    "A": {
+      "name": "Ava",
+      "voice": "af_heart"
+    },
+    "B": {
+      "name": "Michael",
+      "voice": "am_michael"
+    }
+  },
+  "speed": 1.0,
+  "pause_ms": {
+    "turn": 350,
+    "segment": 900
+  },
+  "sources": [
+    {
+      "name": "The New York Times",
+      "url": ""
+    },
+    {
+      "name": "The Washington Post",
+      "url": ""
+    },
+    {
+      "name": "WIRED",
+      "url": ""
+    },
+    {
+      "name": "Merrill",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "open",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, and welcome to the JimsNews Daily Briefing for Wednesday, December twenty-third."
+        },
+        {
+          "speaker": "B",
+          "text": "A I first, then finance. We'll start with the big themes across our sources, then get into the stories."
+        },
+        {
+          "speaker": "A",
+          "text": "The A I news covers American chips turning up in Iranian drones, Congress taking on the chip war, A I fixing software bugs, and a map of A I-powered cameras. The money news covers a strong holiday shopping season, rising insurance costs, a chip boss's new venture, and a big bank's view of the markets."
+        }
+      ]
+    },
+    {
+      "id": "ai-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Three themes in A I this morning. First, the chip war, with Nvidia chips found in Iranian drones and Congress moving to slow China's progress."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, A I and security, from Anthropic's bug-patching report to a nationwide map of A I-powered license-plate cameras."
+        },
+        {
+          "speaker": "B",
+          "text": "And third, A I in everyday life, from classrooms and elections to the movies, where audiences are pushing back."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The New York Times reports that Nvidia chips were found this year in Iranian drones that were used to attack American forces in the Middle East. The Times says the discovery comes as concerns over chip smuggling rise."
+        },
+        {
+          "speaker": "B",
+          "text": "The Morning from the Times adds that it was American intelligence agencies that found the chips. The Times also points to a twenty twenty-five video call with Nvidia chief Jensen Huang that it says left White House officials astonished."
+        },
+        {
+          "speaker": "A",
+          "text": "WIRED's Paresh Dave says Congress just took the A I chip war against China into its own hands. WIRED says Huang's affairs galvanized lawmakers to pass sweeping measures designed to slow China's development of advanced A I."
+        },
+        {
+          "speaker": "B",
+          "text": "That follows the House vote we covered yesterday, which sent a bill tightening chip export rules through both chambers."
+        },
+        {
+          "speaker": "A",
+          "text": "Now security. In an exclusive, WIRED's Lily Hay Newman looks at Anthropic's new open-source patch report. The good news, WIRED says, is that Anthropic's Claude is getting better at writing decent fixes for software vulnerabilities, not just finding the bugs."
+        },
+        {
+          "speaker": "B",
+          "text": "The bad news, according to WIRED, is that the latest numbers show defenders are still overwhelmed by flaws."
+        },
+        {
+          "speaker": "A",
+          "text": "The Washington Post's The Seven follows up its Flock investigation with a map. The Post says Flock's license-plate readers have quietly gone up in more than five thousand American communities, and the company does not disclose where they are."
+        },
+        {
+          "speaker": "B",
+          "text": "The Post says it confirmed the locations of more than one hundred thirty thousand cameras, and its analysis found a racial disparity in the network's reach."
+        },
+        {
+          "speaker": "A",
+          "text": "The Post Most also highlights two more A I stories: an inside look at the Democrats' A I-powered election protection operation, and what happened after fifty-three Brown University students admitted to using A I to cheat."
+        },
+        {
+          "speaker": "B",
+          "text": "Finally, WIRED's Angela Watercutter argues that audiences don't want A I, and Hollywood should listen. She says some of the year's biggest box office hits, like The Odyssey, Backrooms and Dune Part Three, looked nothing like the A I slop filling social media feeds."
+        },
+        {
+          "speaker": "A",
+          "text": "Filmmakers, WIRED says, should take note."
+        }
+      ]
+    },
+    {
+      "id": "finance-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Now finance, and three themes. First, holiday shopping, which came in stronger than expected."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, household costs, with insurance bills not falling the way people might hope."
+        },
+        {
+          "speaker": "B",
+          "text": "And third, money and markets, from a chip executive's new venture firm to a big bank's outlook."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The Morning from The New York Times says Americans spent more this holiday season than last, despite a higher cost of living. Data released Tuesday showed retail sales up five point seven percent from the start of November through last Sunday, compared with the same stretch last year. That's more than analysts expected."
+        },
+        {
+          "speaker": "B",
+          "text": "A lot of that went to Amazon. The Times' Karen Weise says more than two hundred million Americans, roughly three quarters of adults, are estimated to have Amazon Prime accounts, and most of them order at least once a week."
+        },
+        {
+          "speaker": "A",
+          "text": "Weise says Amazon is very good at delivery, but the shopping itself is chaotic, a jumble of ads, look-alike products, influencer videos, and even A I-generated images of gold trophies. Her article digs into why."
+        },
+        {
+          "speaker": "B",
+          "text": "On household costs, The Washington Post's The Post Most asks why car insurance isn't cheaper for people who now drive half as much as they used to. The Post says lowering mileage might help cut premiums."
+        },
+        {
+          "speaker": "A",
+          "text": "The Post also says health insurance through work no longer protects people from rising costs the way it once did."
+        },
+        {
+          "speaker": "B",
+          "text": "In tech money, WIRED's Lauren Goode reports that Intel chief executive Lip-Bu Tan, whom WIRED calls Silicon Valley's most well-connected chip boss, has started a new venture capital firm with his son. Tan told WIRED it's kind of his hobby."
+        },
+        {
+          "speaker": "A",
+          "text": "For the bigger picture, Merrill's market commentary, which we touched on yesterday, holds that a tougher Federal Reserve and higher real interest rates weighed on stocks this year and upset bets against the dollar."
+        },
+        {
+          "speaker": "B",
+          "text": "Merrill sees signs of cooling inflation that could make next year friendlier, and it still sees strong foreign appetite for American investments as a support for growth."
+        },
+        {
+          "speaker": "A",
+          "text": "As always, this is the newsletters' commentary, not investment advice."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "That's the daily briefing. Sources today: The New York Times, The Washington Post, WIRED and Merrill."
+        },
+        {
+          "speaker": "A",
+          "text": "Coming up, watch for more on how American chips are reaching Iran, and what Congress's new chip measures mean for Nvidia."
+        },
+        {
+          "speaker": "B",
+          "text": "And with Christmas just two days away, look for the final tallies on holiday spending."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks for listening, and have a good Wednesday."
+        }
+      ]
+    }
+  ]
+}
