@@ -1,0 +1,33 @@
+A: Good morning, and welcome to the JimsNews Daily Briefing for Thursday, December twenty-fourth. It's Christmas Eve.
+B: A I first, then finance. We'll start with the big themes across our sources, then get into the stories.
+A: The A I news covers a criminal case tied to Nvidia chip smuggling, a public that's warming to A I-generated content, and a wave of anxiety about where A I is headed.
+B: The money news covers a trade truce with China, Iran's shrinking oil exports, a royal investor leaving a crypto firm, and what the holidays are costing travelers and cooks.
+B: Three themes in A I this morning. First, the crackdown on chip smuggling, which is now moving beyond the United States.
+A: Second, A I and culture, with one report saying the public has learned to love fake content, even as moviegoers push back.
+B: And third, A I anxiety, from holiday doomsday prep to Silicon Valley turning to the pope.
+A: In breaking news, The New York Times reports that Singapore is set to be the first country to bring criminal charges against Megaspeed, the data center company at the heart of a scandal involving Nvidia.
+B: The Times says Megaspeed is also under investigation by American authorities over suspected chip smuggling.
+A: That lands right after WIRED's report, which we covered yesterday, that Congress passed sweeping measures to slow China's development of advanced A I, measures WIRED says were galvanized by Nvidia chief Jensen Huang's affairs.
+B: Now culture. WIRED's Ej Dickson calls twenty twenty-six the year the internet learned to stop worrying and love fake content.
+A: WIRED says a previously skeptical public is now enamored with A I-generated memes and videos online, and it asks what that means for the culture at large.
+B: An interesting contrast with WIRED's Angela Watercutter piece from yesterday, which argued that at the box office, audiences don't want A I.
+A: Then there's the anxiety. WIRED's Lauren Goode says Silicon Valley is having a spiritual reckoning, and it starts with the pope.
+B: Goode says this year saw the rise of papal parties, where people gather for live readings of Pope Leo the Fourteenth's encyclical on the perils of A I. Tech workers, she suggests, are yearning for something bigger.
+A: And The Washington Post's The Post Most says the hot topic this holiday season is how to prepare for an A I-fueled doomsday.
+B: So depending on who you ask, A I is either the new favorite entertainment or the thing to stock the pantry for.
+A: Now finance, and three themes. First, trade and energy, with a truce extended with China and Iran's oil exports squeezed.
+B: Second, crypto, where a major investor has walked away from the Trump family's crypto business.
+A: And third, the cost of the holidays, from airfares to the Christmas roast.
+B: The Morning from The New York Times says the United States agreed to a six-month extension of its trade truce with China, to keep economic relations steady.
+A: The Times also reports that the American blockade has crushed Iran's oil exports, choking off billions of dollars, though Iran has managed to get out a small amount of fuel products.
+B: In crypto, The New York Times reports that Sheikh Tahnoon, a member of the Emirati ruling family, has divested from World Liberty Financial, the Trump family's crypto firm.
+A: The Times says the move comes as the Emirates brace for heightened scrutiny from Congress next year, and The Morning adds that the money will go to American charities.
+B: On holiday costs, The Morning says airfares have been high all year because of the price of jet fuel. The average round-trip domestic flight cost six hundred twenty-two dollars as of last week, up eleven percent from a year ago.
+A: Triple A estimates more than one hundred twenty-one million Americans will travel this holiday season, most of them by car.
+B: And the Times says early Amtrak bookings were up thirteen percent from last year, helped by a new Acela train that raised capacity in the Northeast Corridor by fifty percent.
+A: At the dinner table, The Washington Post's The Post Most looks at why your Christmas roast costs so much this year, and what to cook instead.
+B: As always, this is the newsletters' commentary, not investment advice.
+A: That's the daily briefing. Sources today: The New York Times, WIRED and The Washington Post.
+B: Coming up, watch for Singapore's case against Megaspeed, and what American investigators turn up on chip smuggling.
+A: And with a major storm hitting the East Coast today, keep an eye on holiday travel delays.
+B: Thanks for listening, have a good Thursday, and a merry Christmas.

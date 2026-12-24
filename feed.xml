@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Daily Briefing, December 24, 2026</title>
+      <description>The New York Times on Singapore moving to bring criminal charges against Megaspeed, the data center firm at the center of an Nvidia chip smuggling scandal, plus a China trade truce extension, Iran's collapsing oil exports, an Emirati royal exiting the Trump family's crypto firm and pricier holiday airfares; WIRED on the public warming to A I-generated content and Silicon Valley's spiritual reckoning over A I; and The Washington Post on A I doomsday prep and the cost of the Christmas roast. Sources: The New York Times, WIRED, The Washington Post.</description>
+      <pubDate>Thu, 24 Dec 2026 07:00:59 -0800</pubDate>
+      <guid isPermaLink="false">daily-2026-12-24</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2026-12-24.mp3" length="4897276" type="audio/mpeg"/>
+      <itunes:duration>00:05:06</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Daily Briefing, December 23, 2026</title>
       <description>The New York Times on Nvidia chips found in Iranian drones and a strong holiday shopping season led by Amazon; WIRED on Congress taking on the A I chip war, Anthropic's bug-patching report, audiences rejecting A I in movies and Intel chief Lip-Bu Tan's new venture firm; The Washington Post on its map of Flock's A I-powered cameras, A I in elections and classrooms, and rising insurance costs; and Merrill's general market view. Sources: The New York Times, The Washington Post, WIRED, Merrill.</description>
       <pubDate>Wed, 23 Dec 2026 07:01:08 -0800</pubDate>
