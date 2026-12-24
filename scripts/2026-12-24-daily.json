@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "date": "2026-12-24",
+  "feed": "daily",
+  "guid": "daily-2026-12-24",
+  "title": "JimsNews Daily Briefing, December 24, 2026",
+  "description": "The New York Times on Singapore moving to bring criminal charges against Megaspeed, the data center firm at the center of an Nvidia chip smuggling scandal, plus a China trade truce extension, Iran's collapsing oil exports, an Emirati royal exiting the Trump family's crypto firm and pricier holiday airfares; WIRED on the public warming to A I-generated content and Silicon Valley's spiritual reckoning over A I; and The Washington Post on A I doomsday prep and the cost of the Christmas roast.",
+  "voices": {
+    "A": {
+      "name": "Ava",
+      "voice": "af_heart"
+    },
+    "B": {
+      "name": "Michael",
+      "voice": "am_michael"
+    }
+  },
+  "speed": 1.0,
+  "pause_ms": {
+    "turn": 350,
+    "segment": 900
+  },
+  "sources": [
+    {
+      "name": "The New York Times",
+      "url": ""
+    },
+    {
+      "name": "WIRED",
+      "url": ""
+    },
+    {
+      "name": "The Washington Post",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "open",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, and welcome to the JimsNews Daily Briefing for Thursday, December twenty-fourth. It's Christmas Eve."
+        },
+        {
+          "speaker": "B",
+          "text": "A I first, then finance. We'll start with the big themes across our sources, then get into the stories."
+        },
+        {
+          "speaker": "A",
+          "text": "The A I news covers a criminal case tied to Nvidia chip smuggling, a public that's warming to A I-generated content, and a wave of anxiety about where A I is headed."
+        },
+        {
+          "speaker": "B",
+          "text": "The money news covers a trade truce with China, Iran's shrinking oil exports, a royal investor leaving a crypto firm, and what the holidays are costing travelers and cooks."
+        }
+      ]
+    },
+    {
+      "id": "ai-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Three themes in A I this morning. First, the crackdown on chip smuggling, which is now moving beyond the United States."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, A I and culture, with one report saying the public has learned to love fake content, even as moviegoers push back."
+        },
+        {
+          "speaker": "B",
+          "text": "And third, A I anxiety, from holiday doomsday prep to Silicon Valley turning to the pope."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "In breaking news, The New York Times reports that Singapore is set to be the first country to bring criminal charges against Megaspeed, the data center company at the heart of a scandal involving Nvidia."
+        },
+        {
+          "speaker": "B",
+          "text": "The Times says Megaspeed is also under investigation by American authorities over suspected chip smuggling."
+        },
+        {
+          "speaker": "A",
+          "text": "That lands right after WIRED's report, which we covered yesterday, that Congress passed sweeping measures to slow China's development of advanced A I, measures WIRED says were galvanized by Nvidia chief Jensen Huang's affairs."
+        },
+        {
+          "speaker": "B",
+          "text": "Now culture. WIRED's Ej Dickson calls twenty twenty-six the year the internet learned to stop worrying and love fake content."
+        },
+        {
+          "speaker": "A",
+          "text": "WIRED says a previously skeptical public is now enamored with A I-generated memes and videos online, and it asks what that means for the culture at large."
+        },
+        {
+          "speaker": "B",
+          "text": "An interesting contrast with WIRED's Angela Watercutter piece from yesterday, which argued that at the box office, audiences don't want A I."
+        },
+        {
+          "speaker": "A",
+          "text": "Then there's the anxiety. WIRED's Lauren Goode says Silicon Valley is having a spiritual reckoning, and it starts with the pope."
+        },
+        {
+          "speaker": "B",
+          "text": "Goode says this year saw the rise of papal parties, where people gather for live readings of Pope Leo the Fourteenth's encyclical on the perils of A I. Tech workers, she suggests, are yearning for something bigger."
+        },
+        {
+          "speaker": "A",
+          "text": "And The Washington Post's The Post Most says the hot topic this holiday season is how to prepare for an A I-fueled doomsday."
+        },
+        {
+          "speaker": "B",
+          "text": "So depending on who you ask, A I is either the new favorite entertainment or the thing to stock the pantry for."
+        }
+      ]
+    },
+    {
+      "id": "finance-themes",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Now finance, and three themes. First, trade and energy, with a truce extended with China and Iran's oil exports squeezed."
+        },
+        {
+          "speaker": "B",
+          "text": "Second, crypto, where a major investor has walked away from the Trump family's crypto business."
+        },
+        {
+          "speaker": "A",
+          "text": "And third, the cost of the holidays, from airfares to the Christmas roast."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "The Morning from The New York Times says the United States agreed to a six-month extension of its trade truce with China, to keep economic relations steady."
+        },
+        {
+          "speaker": "A",
+          "text": "The Times also reports that the American blockade has crushed Iran's oil exports, choking off billions of dollars, though Iran has managed to get out a small amount of fuel products."
+        },
+        {
+          "speaker": "B",
+          "text": "In crypto, The New York Times reports that Sheikh Tahnoon, a member of the Emirati ruling family, has divested from World Liberty Financial, the Trump family's crypto firm."
+        },
+        {
+          "speaker": "A",
+          "text": "The Times says the move comes as the Emirates brace for heightened scrutiny from Congress next year, and The Morning adds that the money will go to American charities."
+        },
+        {
+          "speaker": "B",
+          "text": "On holiday costs, The Morning says airfares have been high all year because of the price of jet fuel. The average round-trip domestic flight cost six hundred twenty-two dollars as of last week, up eleven percent from a year ago."
+        },
+        {
+          "speaker": "A",
+          "text": "Triple A estimates more than one hundred twenty-one million Americans will travel this holiday season, most of them by car."
+        },
+        {
+          "speaker": "B",
+          "text": "And the Times says early Amtrak bookings were up thirteen percent from last year, helped by a new Acela train that raised capacity in the Northeast Corridor by fifty percent."
+        },
+        {
+          "speaker": "A",
+          "text": "At the dinner table, The Washington Post's The Post Most looks at why your Christmas roast costs so much this year, and what to cook instead."
+        },
+        {
+          "speaker": "B",
+          "text": "As always, this is the newsletters' commentary, not investment advice."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That's the daily briefing. Sources today: The New York Times, WIRED and The Washington Post."
+        },
+        {
+          "speaker": "B",
+          "text": "Coming up, watch for Singapore's case against Megaspeed, and what American investigators turn up on chip smuggling."
+        },
+        {
+          "speaker": "A",
+          "text": "And with a major storm hitting the East Coast today, keep an eye on holiday travel delays."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks for listening, have a good Thursday, and a merry Christmas."
+        }
+      ]
+    }
+  ]
+}
