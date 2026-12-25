@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Daily Briefing, December 25, 2026</title>
+      <description>The New York Times on Singapore's criminal case against Megaspeed, Super Micro's role in Nvidia chip smuggling, the wider Jensen Huang saga, his tensions with Elon Musk, Iran's collapsing oil exports and Emirati investors leaving the Trump family's crypto firm; WIRED on Washington, D C blocking robotaxis and A I in higher education; and The Washington Post on a former Google researcher's view of A I and America's struggling breweries. Sources: The New York Times, WIRED, The Washington Post.</description>
+      <pubDate>Fri, 25 Dec 2026 07:00:48 -0800</pubDate>
+      <guid isPermaLink="false">daily-2026-12-25</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2026-12-25.mp3" length="4311292" type="audio/mpeg"/>
+      <itunes:duration>00:04:29</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Daily Briefing, December 24, 2026</title>
       <description>The New York Times on Singapore moving to bring criminal charges against Megaspeed, the data center firm at the center of an Nvidia chip smuggling scandal, plus a China trade truce extension, Iran's collapsing oil exports, an Emirati royal exiting the Trump family's crypto firm and pricier holiday airfares; WIRED on the public warming to A I-generated content and Silicon Valley's spiritual reckoning over A I; and The Washington Post on A I doomsday prep and the cost of the Christmas roast. Sources: The New York Times, WIRED, The Washington Post.</description>
       <pubDate>Thu, 24 Dec 2026 07:00:59 -0800</pubDate>
