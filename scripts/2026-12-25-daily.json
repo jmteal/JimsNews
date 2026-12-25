@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "date": "2026-12-25",
+  "feed": "daily",
+  "guid": "daily-2026-12-25",
+  "title": "JimsNews Daily Briefing, December 25, 2026",
+  "description": "The New York Times on Singapore's criminal case against Megaspeed, Super Micro's role in Nvidia chip smuggling, the wider Jensen Huang saga, his tensions with Elon Musk, Iran's collapsing oil exports and Emirati investors leaving the Trump family's crypto firm; WIRED on Washington, D C blocking robotaxis and A I in higher education; and The Washington Post on a former Google researcher's view of A I and America's struggling breweries.",
+  "voices": {
+    "A": {
+      "name": "Ava",
+      "voice": "af_heart"
+    },
+    "B": {
+      "name": "Michael",
+      "voice": "am_michael"
+    }
+  },
+  "speed": 1.0,
+  "pause_ms": {
+    "turn": 350,
+    "segment": 900
+  },
+  "sources": [
+    {
+      "name": "The New York Times",
+      "url": ""
+    },
+    {
+      "name": "WIRED",
+      "url": ""
+    },
+    {
+      "name": "The Washington Post",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "open",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, and welcome to the JimsNews Daily Briefing for Friday, December twenty-fifth. It's Christmas Day."
+        },
+        {
+          "speaker": "B",
+          "text": "A I first, then finance. We'll start with the big themes across our sources, then get into the stories."
+        },
+        {
+          "speaker": "A",
+          "text": "The A I news covers the widening Nvidia chip smuggling saga, a setback for robotaxis in the nation's capital, and a debate over A I on campus."
+        },
+        {
+          "speaker": "B",
+          "text": "The money news covers Iran's shrinking oil exports, Emirati investors leaving a crypto firm, and America's breweries running dry."
+        }
+      ]
+    },
+    {
+      "id": "ai-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Three themes in A I this morning. First, the Nvidia smuggling scandal, which now reaches well beyond a single data center company."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, A I meeting resistance in the real world, with one city saying no to self-driving cars."
+        },
+        {
+          "speaker": "B",
+          "text": "And third, A I and people, from the college classroom to a researcher who studied how A I thinks."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The Morning from The New York Times says Singapore is set to become the first country to criminally charge Megaspeed, the data center company at the heart of a scandal over smuggling Nvidia chips to China. We covered that breaking news yesterday."
+        },
+        {
+          "speaker": "B",
+          "text": "The new piece today: The Morning says authorities in the United States and Taiwan have traced major Chinese chip smugglers back to Super Micro, a company the Times calls Nvidia's oldest ally."
+        },
+        {
+          "speaker": "A",
+          "text": "The Times lays out how Super Micro became a back door for bootleg chips."
+        },
+        {
+          "speaker": "B",
+          "text": "The Times also argues that the saga of Nvidia chief Jensen Huang is about much more than his affairs. Beyond the scandal, it says, it has illuminated a vast global effort to power China's A I ambitions."
+        },
+        {
+          "speaker": "A",
+          "text": "And The Morning reports that Huang and Elon Musk have built a mutually beneficial relationship, but that in private, tensions between them are flaring."
+        },
+        {
+          "speaker": "B",
+          "text": "Now robotaxis. WIRED's Aarian Marshall says the Waymo wars are just beginning."
+        },
+        {
+          "speaker": "A",
+          "text": "WIRED reports that this fall, the Washington, D C city council voted against letting self-driving cars on the District's streets, and it says that could signal bad news for the future of American robotaxis."
+        },
+        {
+          "speaker": "B",
+          "text": "On campus, WIRED runs a piece by Amiee Flynn-Curran, who says a former student tricked the author for a New York Times story about A I, and missed the point."
+        },
+        {
+          "speaker": "A",
+          "text": "The argument is that the conversation around A I and higher education shouldn't just be about cheating."
+        },
+        {
+          "speaker": "B",
+          "text": "And The Washington Post's The Post Most points readers to a profile of a man who studied A I's inner mind at Google and now wants the world to know what he's seeing."
+        },
+        {
+          "speaker": "A",
+          "text": "The newsletter gives only the headline, but it's one of the stories Post readers are sharing most."
+        }
+      ]
+    },
+    {
+      "id": "finance-themes",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Now finance, and three themes. First, energy and sanctions, with Iran's oil exports under heavy pressure."
+        },
+        {
+          "speaker": "B",
+          "text": "Second, crypto, where investors tied to a royal family have pulled their money from the Trump family's company."
+        },
+        {
+          "speaker": "A",
+          "text": "And third, changing consumer habits, as Americans drink less."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "The New York Times reports that the American blockade has crushed Iran's oil exports, and the paper walks through how that has played out."
+        },
+        {
+          "speaker": "A",
+          "text": "In crypto, the Times reports that investors tied to the ruling family of the United Arab Emirates have pulled their financial stake out of the Trump family's crypto company. That's a follow-up to the story we covered yesterday."
+        },
+        {
+          "speaker": "B",
+          "text": "And The Washington Post's The Post Most says that after years of booming business, America's breweries are tapped out."
+        },
+        {
+          "speaker": "A",
+          "text": "The Post reports that hundreds of breweries are closing as Americans drink less alcohol and enthusiasm for craft beer fades. It points to ConfluxCity Brewing Company as one of them."
+        },
+        {
+          "speaker": "B",
+          "text": "It's another of the stories Post readers have been passing around this week."
+        },
+        {
+          "speaker": "A",
+          "text": "As always, this is the newsletters' commentary, not investment advice."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "That's the daily briefing. Sources today: The New York Times, WIRED and The Washington Post."
+        },
+        {
+          "speaker": "A",
+          "text": "Coming up, watch for Singapore's case against Megaspeed, and what investigators turn up about Super Micro."
+        },
+        {
+          "speaker": "B",
+          "text": "And keep an eye on whether other cities follow Washington in putting the brakes on robotaxis."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks for listening, have a good Friday, and a merry Christmas."
+        }
+      ]
+    }
+  ]
+}
