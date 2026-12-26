@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Daily Briefing, December 26, 2026</title>
+      <description>The New York Times on Pope Leo's and King Charles's Christmas warnings about A I, the OpenAI film Artificial, readers' year-end advice, leftover flexible spending money, cheap home winterizing and a Chilean copper town turned ghost town; and WIRED on A I driving more frequent phone updates and prediction markets spoiling reality TV. Sources: The New York Times, WIRED.</description>
+      <pubDate>Sat, 26 Dec 2026 07:00:52 -0800</pubDate>
+      <guid isPermaLink="false">daily-2026-12-26</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2026-12-26.mp3" length="4334716" type="audio/mpeg"/>
+      <itunes:duration>00:04:31</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Daily Briefing, December 25, 2026</title>
       <description>The New York Times on Singapore's criminal case against Megaspeed, Super Micro's role in Nvidia chip smuggling, the wider Jensen Huang saga, his tensions with Elon Musk, Iran's collapsing oil exports and Emirati investors leaving the Trump family's crypto firm; WIRED on Washington, D C blocking robotaxis and A I in higher education; and The Washington Post on a former Google researcher's view of A I and America's struggling breweries. Sources: The New York Times, WIRED, The Washington Post.</description>
       <pubDate>Fri, 25 Dec 2026 07:00:48 -0800</pubDate>
