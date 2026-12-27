@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "date": "2026-12-27",
+  "feed": "daily",
+  "guid": "daily-2026-12-27",
+  "title": "JimsNews Daily Briefing, December 27, 2026",
+  "description": "WIRED on vibe printing with A I chatbots and three D printers, personalized phone widgets built with Claude, and lab-grown mini brains; The Washington Post on a woman whose A I likeness went viral, surprise bills from doctors' A I note-takers, tariffs and trade, Jensen Huang's problems, the Smithsonian gift shop's tax secret, Tesla's electric semis and the gender pay gap; and The New York Times on war-driven prices for Iowa farmers and a family feud over a French fry fortune.",
+  "voices": {
+    "A": {
+      "name": "Ava",
+      "voice": "af_heart"
+    },
+    "B": {
+      "name": "Michael",
+      "voice": "am_michael"
+    }
+  },
+  "speed": 1.0,
+  "pause_ms": {
+    "turn": 350,
+    "segment": 900
+  },
+  "sources": [
+    {
+      "name": "WIRED",
+      "url": ""
+    },
+    {
+      "name": "The Washington Post",
+      "url": ""
+    },
+    {
+      "name": "The New York Times",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "open",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, and welcome to the JimsNews Daily Briefing for Sunday, December twenty-seventh. We're in that quiet stretch between Christmas and New Year's."
+        },
+        {
+          "speaker": "B",
+          "text": "A I first, then finance. We'll start with the big themes across our sources, then get into the stories."
+        },
+        {
+          "speaker": "A",
+          "text": "The A I news covers making things at home with chatbots and three D printers, a woman whose A I likeness went viral, surprise medical bills from A I note-takers, and lab-grown mini brains."
+        },
+        {
+          "speaker": "B",
+          "text": "The money news covers tariffs and trade, the problems facing Nvidia's Jensen Huang, Tesla's electric semis, the gender pay gap, and wartime prices on the farm."
+        }
+      ]
+    },
+    {
+      "id": "ai-themes",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Three themes in A I this morning. First, A I as a do-it-yourself tool, from making objects at home to redesigning your phone."
+        },
+        {
+          "speaker": "B",
+          "text": "Second, A I and the individual, from selling your likeness to the bill that follows a doctor's visit."
+        },
+        {
+          "speaker": "A",
+          "text": "And third, the question of what might come after today's A I."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "WIRED's Paresh Dave says vibe printing is the future of manufacturing. Using A I chatbots and three D printers, a new movement spent this year making toys, props and housewares right at home."
+        },
+        {
+          "speaker": "A",
+          "text": "WIRED puts it bluntly: made in China? Not anymore."
+        },
+        {
+          "speaker": "B",
+          "text": "Also from WIRED, Reece Rogers says he's officially a widget guy now. He used Anthropic's Claude to generate several personalized widgets for his smartphone."
+        },
+        {
+          "speaker": "A",
+          "text": "The result, he writes, is that his phone feels less like a collection of apps and more like his own space."
+        },
+        {
+          "speaker": "B",
+          "text": "The Washington Post's Post Most newsletter features the story of a woman who sold her likeness to an A I firm, and then watched her bot go viral."
+        },
+        {
+          "speaker": "A",
+          "text": "The Post also looks at how doctors' A I note-takers can generate surprise bills for patients. So a tool in the exam room can end up affecting what patients pay."
+        },
+        {
+          "speaker": "B",
+          "text": "And WIRED resurfaced one of its big pieces of the year, a story by Claire L. Evans from August, under the headline A I is dead, organoids are alive."
+        },
+        {
+          "speaker": "A",
+          "text": "WIRED says mini human brains are being grown in labs all over the world, and that soon they could outthink neural networks."
+        },
+        {
+          "speaker": "B",
+          "text": "The headline is meant to provoke. File it under long-term questions rather than near-term news."
+        }
+      ]
+    },
+    {
+      "id": "finance-themes",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Now finance, and three themes. First, tariffs and trade, as opinion writers weigh their cost."
+        },
+        {
+          "speaker": "B",
+          "text": "Second, the business of technology, from the A I chip giant to electric trucks."
+        },
+        {
+          "speaker": "A",
+          "text": "And third, money closer to home, from the pay gap to prices on the farm to a family business feud."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "The Washington Post's Week in Ideas newsletter carries two pieces on trade. Thomas W. Hazlett argues that free trade, not tariffs, made what he calls the South Carolina miracle."
+        },
+        {
+          "speaker": "A",
+          "text": "And Ryan Bourne writes that a Christmas tradition dating back to nineteen ninety-seven ended this year, and he blames tariffs."
+        },
+        {
+          "speaker": "B",
+          "text": "Also in Week in Ideas, Adam Lashinsky pinpoints one number that he says explains a big part of the problems facing Jensen Huang, the chief executive of Nvidia."
+        },
+        {
+          "speaker": "A",
+          "text": "The newsletter teases the column without naming the number, but for the company at the center of the A I chip boom, it's one to watch."
+        },
+        {
+          "speaker": "B",
+          "text": "And Scott Hodge, also in Week in Ideas, says the Smithsonian's gift shop has a tax secret."
+        },
+        {
+          "speaker": "A",
+          "text": "Post Most reports that truckers have been waiting for electric semis, and that Tesla's are now ready to roll."
+        },
+        {
+          "speaker": "B",
+          "text": "The Post also says women earn less than men, but can overcome that gap with smart financial planning."
+        },
+        {
+          "speaker": "A",
+          "text": "The Morning from The New York Times, looking back at its year in video, highlights how the war with Iran caused prices to rise for Iowa farmers."
+        },
+        {
+          "speaker": "B",
+          "text": "And The Morning flags a business feud with a French fry twist. An heiress to a food fortune wants out of the family business, and it has become a bitter legal dispute."
+        },
+        {
+          "speaker": "A",
+          "text": "As always, this is the newsletters' commentary, not investment advice."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "That's the daily briefing. Sources today: WIRED, The Washington Post and The New York Times."
+        },
+        {
+          "speaker": "A",
+          "text": "Coming up, watch whether vibe printing grows beyond hobbyists as A I chatbots and home printers improve."
+        },
+        {
+          "speaker": "B",
+          "text": "And keep an eye on how the tariff debate plays out as the new year begins."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks for listening, and have a good Sunday."
+        }
+      ]
+    }
+  ]
+}
