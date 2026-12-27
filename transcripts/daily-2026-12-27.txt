@@ -1,0 +1,33 @@
+A: Good morning, and welcome to the JimsNews Daily Briefing for Sunday, December twenty-seventh. We're in that quiet stretch between Christmas and New Year's.
+B: A I first, then finance. We'll start with the big themes across our sources, then get into the stories.
+A: The A I news covers making things at home with chatbots and three D printers, a woman whose A I likeness went viral, surprise medical bills from A I note-takers, and lab-grown mini brains.
+B: The money news covers tariffs and trade, the problems facing Nvidia's Jensen Huang, Tesla's electric semis, the gender pay gap, and wartime prices on the farm.
+A: Three themes in A I this morning. First, A I as a do-it-yourself tool, from making objects at home to redesigning your phone.
+B: Second, A I and the individual, from selling your likeness to the bill that follows a doctor's visit.
+A: And third, the question of what might come after today's A I.
+B: WIRED's Paresh Dave says vibe printing is the future of manufacturing. Using A I chatbots and three D printers, a new movement spent this year making toys, props and housewares right at home.
+A: WIRED puts it bluntly: made in China? Not anymore.
+B: Also from WIRED, Reece Rogers says he's officially a widget guy now. He used Anthropic's Claude to generate several personalized widgets for his smartphone.
+A: The result, he writes, is that his phone feels less like a collection of apps and more like his own space.
+B: The Washington Post's Post Most newsletter features the story of a woman who sold her likeness to an A I firm, and then watched her bot go viral.
+A: The Post also looks at how doctors' A I note-takers can generate surprise bills for patients. So a tool in the exam room can end up affecting what patients pay.
+B: And WIRED resurfaced one of its big pieces of the year, a story by Claire L. Evans from August, under the headline A I is dead, organoids are alive.
+A: WIRED says mini human brains are being grown in labs all over the world, and that soon they could outthink neural networks.
+B: The headline is meant to provoke. File it under long-term questions rather than near-term news.
+A: Now finance, and three themes. First, tariffs and trade, as opinion writers weigh their cost.
+B: Second, the business of technology, from the A I chip giant to electric trucks.
+A: And third, money closer to home, from the pay gap to prices on the farm to a family business feud.
+B: The Washington Post's Week in Ideas newsletter carries two pieces on trade. Thomas W. Hazlett argues that free trade, not tariffs, made what he calls the South Carolina miracle.
+A: And Ryan Bourne writes that a Christmas tradition dating back to nineteen ninety-seven ended this year, and he blames tariffs.
+B: Also in Week in Ideas, Adam Lashinsky pinpoints one number that he says explains a big part of the problems facing Jensen Huang, the chief executive of Nvidia.
+A: The newsletter teases the column without naming the number, but for the company at the center of the A I chip boom, it's one to watch.
+B: And Scott Hodge, also in Week in Ideas, says the Smithsonian's gift shop has a tax secret.
+A: Post Most reports that truckers have been waiting for electric semis, and that Tesla's are now ready to roll.
+B: The Post also says women earn less than men, but can overcome that gap with smart financial planning.
+A: The Morning from The New York Times, looking back at its year in video, highlights how the war with Iran caused prices to rise for Iowa farmers.
+B: And The Morning flags a business feud with a French fry twist. An heiress to a food fortune wants out of the family business, and it has become a bitter legal dispute.
+A: As always, this is the newsletters' commentary, not investment advice.
+B: That's the daily briefing. Sources today: WIRED, The Washington Post and The New York Times.
+A: Coming up, watch whether vibe printing grows beyond hobbyists as A I chatbots and home printers improve.
+B: And keep an eye on how the tariff debate plays out as the new year begins.
+A: Thanks for listening, and have a good Sunday.

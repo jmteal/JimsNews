@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Daily Briefing, December 27, 2026</title>
+      <description>WIRED on vibe printing with A I chatbots and three D printers, personalized phone widgets built with Claude, and lab-grown mini brains; The Washington Post on a woman whose A I likeness went viral, surprise bills from doctors' A I note-takers, tariffs and trade, Jensen Huang's problems, the Smithsonian gift shop's tax secret, Tesla's electric semis and the gender pay gap; and The New York Times on war-driven prices for Iowa farmers and a family feud over a French fry fortune. Sources: WIRED, The Washington Post, The New York Times.</description>
+      <pubDate>Sun, 27 Dec 2026 07:00:49 -0800</pubDate>
+      <guid isPermaLink="false">daily-2026-12-27</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2026-12-27.mp3" length="4342396" type="audio/mpeg"/>
+      <itunes:duration>00:04:31</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Daily Briefing, December 26, 2026</title>
       <description>The New York Times on Pope Leo's and King Charles's Christmas warnings about A I, the OpenAI film Artificial, readers' year-end advice, leftover flexible spending money, cheap home winterizing and a Chilean copper town turned ghost town; and WIRED on A I driving more frequent phone updates and prediction markets spoiling reality TV. Sources: The New York Times, WIRED.</description>
       <pubDate>Sat, 26 Dec 2026 07:00:52 -0800</pubDate>
