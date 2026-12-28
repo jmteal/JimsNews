@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Daily Briefing, December 28, 2026</title>
+      <description>WIRED on the most dangerous people online in twenty twenty-six, A I coming for mathematicians, a robotic claw and self-driving trash cans, and Estonia's plan to crack down on crypto; The New York Times on A I making workplaces congested, A I finding something in a nineteen sixty-eight space photo, writers skewering A I jargon and robot umpires, Sam Altman's estate, the new A I chip export law, Singapore's charges against Megaspeed, a pickleball bankruptcy and Hollywood writers turning to advertising; and The Washington Post on the chip law and the Nvidia scandal, hidden rent fees, estate planning mistakes and a hidden stock risk. Sources: The New York Times, WIRED, The Washington Post.</description>
+      <pubDate>Mon, 28 Dec 2026 07:01:17 -0800</pubDate>
+      <guid isPermaLink="false">daily-2026-12-28</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2026-12-28.mp3" length="6195196" type="audio/mpeg"/>
+      <itunes:duration>00:06:27</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Daily Briefing, December 27, 2026</title>
       <description>WIRED on vibe printing with A I chatbots and three D printers, personalized phone widgets built with Claude, and lab-grown mini brains; The Washington Post on a woman whose A I likeness went viral, surprise bills from doctors' A I note-takers, tariffs and trade, Jensen Huang's problems, the Smithsonian gift shop's tax secret, Tesla's electric semis and the gender pay gap; and The New York Times on war-driven prices for Iowa farmers and a family feud over a French fry fortune. Sources: WIRED, The Washington Post, The New York Times.</description>
       <pubDate>Sun, 27 Dec 2026 07:00:49 -0800</pubDate>

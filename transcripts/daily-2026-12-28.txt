@@ -1,0 +1,36 @@
+A: Good morning, and welcome to the JimsNews Daily Briefing for Monday, December twenty-eighth. The last week of twenty twenty-six is underway.
+B: A I first, then finance. We'll start with the big themes across our sources, then get into the stories.
+A: The A I news covers the year's most dangerous people online, A I's push into math and robotics, a hidden find in an old space photo, and writers taking aim at A I's jargon and its effect on work.
+B: The money news covers the new chip export law and the Nvidia scandal, criminal charges in Singapore, a crypto crackdown idea from Estonia, a pickleball bankruptcy, and hidden rent fees.
+A: Three themes in A I this morning. First, A I and work, from mathematicians to umpires to the office.
+B: Second, A I moving into the physical world, from robotic claws to self-driving trash cans.
+A: And third, how we talk about A I, and the people shaping it.
+B: WIRED's year-end list of the most dangerous people on the internet in twenty twenty-six runs from A I leaders to Iranian hackers. These are the figures WIRED says made life online scarier and more out of control this year.
+A: Also from WIRED, Paresh Dave and Isabella Ward say math drama is officially the sexiest drama. In twenty twenty-six, they write, A I came for the mathematicians, raising the question of whether anyone is safe.
+B: In the office, The Morning from The New York Times flags an opinion piece by a Princeton professor, who argues that instead of unlocking wild productivity, A I is making workplaces congested.
+A: WIRED resurfaced an April piece by Will Knight, who has covered robots for years and says this one is different. From sorting chicken nuggets to screwing in lightbulbs, Eka's robotic claw feels to him like a ChatGPT moment for the physical world.
+B: And WIRED explains why adorable self-driving trash cans have been unleashed in Japan's busiest train station. The idea is that a cutting-edge machine doesn't have to look like one.
+A: The Times also reports that A I found something hiding in a photo from space taken in nineteen sixty-eight. The newsletter teases the story without saying what it was.
+B: Frank Bruni's best sentences of the year, in his Times Opinion newsletter, includes a section on A I. Peggy Noonan, writing in The Wall Street Journal, called the industry phrase pacing the frontier so clever as to be close to demonic.
+A: Josh Tyrangiel, in The Atlantic, said the industry has pivoted from the language of nightmares to the stuff of comas. Humans, he wrote, invented something genuinely miraculous and then rushed to dress it in a fleece vest.
+B: And J R Moehringer, in The Times, asked why we treat technology as foregone and irresistible, like the weather, rather than as a choice we make with eyes wide open.
+A: He was reacting to robot umpires, which will soon call every pitch of every baseball game, leaving human umpires, as he put it, as costumed extras.
+B: Finally, The Morning says Sam Altman, the chief executive of Open A I, paid fifteen point seven million dollars for a nine hundred fifty acre estate in Northern California in twenty twenty. He has since gotten permits for twenty-two and a half million dollars in construction, and The Times asks if he's preparing for something.
+A: Now finance, and three themes. First, the fight over A I chips, from Washington to Singapore.
+B: Second, pressure on industries and businesses, from crypto to pickleball to Hollywood.
+A: And third, money closer to home: rent, estates and stocks.
+B: The Morning reports that President Trump said he wouldn't sign a bill limiting sales of advanced A I chips. But it passed Congress with overwhelming bipartisan support and is expected to become law anyway.
+A: The Washington Post's newsletter The Seven says the president will let the export restrictions become law without his signature. He has called the measure unnecessary and harmful to relations with China.
+B: The Post says that will raise tensions with Congress over the Nvidia scandal. It reports that Nvidia's most advanced chips were smuggled into China while the company's chief executive had an affair with a suspected spy.
+A: Meanwhile, The Times reports that prosecutors in Singapore filed criminal charges against Megaspeed, accusing the company of illegally diverting Nvidia chips to China.
+B: The Times says Singapore is under mounting pressure to show it is not a conduit for advanced American technology that Washington is trying to keep out of China's hands.
+A: WIRED profiles Estonia's prime minister, Kristen Michal, an E U hawk on Russia. Her ideas for twenty twenty-seven include closing borders to Russian citizens, blocking alumina exports and cracking down on crypto.
+B: The Morning asks whether pickleball's moment is over, after a major court franchiser filed for bankruptcy.
+A: The Times also reports that as streaming and mergers squeeze television jobs, Hollywood writers are turning to advertising.
+B: Closer to home, The Seven says hidden fees, for pets, working from home or paying electronically, can add hundreds of dollars a month to a rent advertised at two thousand. Experts say unfair fees can be disputed.
+A: The Post also warns that estate planning mistakes can accidentally disinherit children and grandchildren or lead to unwanted tax bills, and it flags a hidden risk in owning a stock that has gained value.
+B: As always, this is the newsletters' commentary, not investment advice.
+A: That's the daily briefing. Sources today: The New York Times, WIRED and The Washington Post.
+B: Coming up, watch how the new chip export law takes effect, and how the Megaspeed case unfolds in Singapore.
+A: And keep an eye on whether A I's push into math and robotics keeps building in the new year.
+B: Thanks for listening, and have a good Monday.
