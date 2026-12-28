@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "date": "2026-12-28",
+  "feed": "daily",
+  "guid": "daily-2026-12-28",
+  "title": "JimsNews Daily Briefing, December 28, 2026",
+  "description": "WIRED on the most dangerous people online in twenty twenty-six, A I coming for mathematicians, a robotic claw and self-driving trash cans, and Estonia's plan to crack down on crypto; The New York Times on A I making workplaces congested, A I finding something in a nineteen sixty-eight space photo, writers skewering A I jargon and robot umpires, Sam Altman's estate, the new A I chip export law, Singapore's charges against Megaspeed, a pickleball bankruptcy and Hollywood writers turning to advertising; and The Washington Post on the chip law and the Nvidia scandal, hidden rent fees, estate planning mistakes and a hidden stock risk.",
+  "voices": {
+    "A": {
+      "name": "Ava",
+      "voice": "af_heart"
+    },
+    "B": {
+      "name": "Michael",
+      "voice": "am_michael"
+    }
+  },
+  "speed": 1.0,
+  "pause_ms": {
+    "turn": 350,
+    "segment": 900
+  },
+  "sources": [
+    {
+      "name": "The New York Times",
+      "url": ""
+    },
+    {
+      "name": "WIRED",
+      "url": ""
+    },
+    {
+      "name": "The Washington Post",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "open",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, and welcome to the JimsNews Daily Briefing for Monday, December twenty-eighth. The last week of twenty twenty-six is underway."
+        },
+        {
+          "speaker": "B",
+          "text": "A I first, then finance. We'll start with the big themes across our sources, then get into the stories."
+        },
+        {
+          "speaker": "A",
+          "text": "The A I news covers the year's most dangerous people online, A I's push into math and robotics, a hidden find in an old space photo, and writers taking aim at A I's jargon and its effect on work."
+        },
+        {
+          "speaker": "B",
+          "text": "The money news covers the new chip export law and the Nvidia scandal, criminal charges in Singapore, a crypto crackdown idea from Estonia, a pickleball bankruptcy, and hidden rent fees."
+        }
+      ]
+    },
+    {
+      "id": "ai-themes",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Three themes in A I this morning. First, A I and work, from mathematicians to umpires to the office."
+        },
+        {
+          "speaker": "B",
+          "text": "Second, A I moving into the physical world, from robotic claws to self-driving trash cans."
+        },
+        {
+          "speaker": "A",
+          "text": "And third, how we talk about A I, and the people shaping it."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "WIRED's year-end list of the most dangerous people on the internet in twenty twenty-six runs from A I leaders to Iranian hackers. These are the figures WIRED says made life online scarier and more out of control this year."
+        },
+        {
+          "speaker": "A",
+          "text": "Also from WIRED, Paresh Dave and Isabella Ward say math drama is officially the sexiest drama. In twenty twenty-six, they write, A I came for the mathematicians, raising the question of whether anyone is safe."
+        },
+        {
+          "speaker": "B",
+          "text": "In the office, The Morning from The New York Times flags an opinion piece by a Princeton professor, who argues that instead of unlocking wild productivity, A I is making workplaces congested."
+        },
+        {
+          "speaker": "A",
+          "text": "WIRED resurfaced an April piece by Will Knight, who has covered robots for years and says this one is different. From sorting chicken nuggets to screwing in lightbulbs, Eka's robotic claw feels to him like a ChatGPT moment for the physical world."
+        },
+        {
+          "speaker": "B",
+          "text": "And WIRED explains why adorable self-driving trash cans have been unleashed in Japan's busiest train station. The idea is that a cutting-edge machine doesn't have to look like one."
+        },
+        {
+          "speaker": "A",
+          "text": "The Times also reports that A I found something hiding in a photo from space taken in nineteen sixty-eight. The newsletter teases the story without saying what it was."
+        },
+        {
+          "speaker": "B",
+          "text": "Frank Bruni's best sentences of the year, in his Times Opinion newsletter, includes a section on A I. Peggy Noonan, writing in The Wall Street Journal, called the industry phrase pacing the frontier so clever as to be close to demonic."
+        },
+        {
+          "speaker": "A",
+          "text": "Josh Tyrangiel, in The Atlantic, said the industry has pivoted from the language of nightmares to the stuff of comas. Humans, he wrote, invented something genuinely miraculous and then rushed to dress it in a fleece vest."
+        },
+        {
+          "speaker": "B",
+          "text": "And J R Moehringer, in The Times, asked why we treat technology as foregone and irresistible, like the weather, rather than as a choice we make with eyes wide open."
+        },
+        {
+          "speaker": "A",
+          "text": "He was reacting to robot umpires, which will soon call every pitch of every baseball game, leaving human umpires, as he put it, as costumed extras."
+        },
+        {
+          "speaker": "B",
+          "text": "Finally, The Morning says Sam Altman, the chief executive of Open A I, paid fifteen point seven million dollars for a nine hundred fifty acre estate in Northern California in twenty twenty. He has since gotten permits for twenty-two and a half million dollars in construction, and The Times asks if he's preparing for something."
+        }
+      ]
+    },
+    {
+      "id": "finance-themes",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Now finance, and three themes. First, the fight over A I chips, from Washington to Singapore."
+        },
+        {
+          "speaker": "B",
+          "text": "Second, pressure on industries and businesses, from crypto to pickleball to Hollywood."
+        },
+        {
+          "speaker": "A",
+          "text": "And third, money closer to home: rent, estates and stocks."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "The Morning reports that President Trump said he wouldn't sign a bill limiting sales of advanced A I chips. But it passed Congress with overwhelming bipartisan support and is expected to become law anyway."
+        },
+        {
+          "speaker": "A",
+          "text": "The Washington Post's newsletter The Seven says the president will let the export restrictions become law without his signature. He has called the measure unnecessary and harmful to relations with China."
+        },
+        {
+          "speaker": "B",
+          "text": "The Post says that will raise tensions with Congress over the Nvidia scandal. It reports that Nvidia's most advanced chips were smuggled into China while the company's chief executive had an affair with a suspected spy."
+        },
+        {
+          "speaker": "A",
+          "text": "Meanwhile, The Times reports that prosecutors in Singapore filed criminal charges against Megaspeed, accusing the company of illegally diverting Nvidia chips to China."
+        },
+        {
+          "speaker": "B",
+          "text": "The Times says Singapore is under mounting pressure to show it is not a conduit for advanced American technology that Washington is trying to keep out of China's hands."
+        },
+        {
+          "speaker": "A",
+          "text": "WIRED profiles Estonia's prime minister, Kristen Michal, an E U hawk on Russia. Her ideas for twenty twenty-seven include closing borders to Russian citizens, blocking alumina exports and cracking down on crypto."
+        },
+        {
+          "speaker": "B",
+          "text": "The Morning asks whether pickleball's moment is over, after a major court franchiser filed for bankruptcy."
+        },
+        {
+          "speaker": "A",
+          "text": "The Times also reports that as streaming and mergers squeeze television jobs, Hollywood writers are turning to advertising."
+        },
+        {
+          "speaker": "B",
+          "text": "Closer to home, The Seven says hidden fees, for pets, working from home or paying electronically, can add hundreds of dollars a month to a rent advertised at two thousand. Experts say unfair fees can be disputed."
+        },
+        {
+          "speaker": "A",
+          "text": "The Post also warns that estate planning mistakes can accidentally disinherit children and grandchildren or lead to unwanted tax bills, and it flags a hidden risk in owning a stock that has gained value."
+        },
+        {
+          "speaker": "B",
+          "text": "As always, this is the newsletters' commentary, not investment advice."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That's the daily briefing. Sources today: The New York Times, WIRED and The Washington Post."
+        },
+        {
+          "speaker": "B",
+          "text": "Coming up, watch how the new chip export law takes effect, and how the Megaspeed case unfolds in Singapore."
+        },
+        {
+          "speaker": "A",
+          "text": "And keep an eye on whether A I's push into math and robotics keeps building in the new year."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks for listening, and have a good Monday."
+        }
+      ]
+    }
+  ]
+}
