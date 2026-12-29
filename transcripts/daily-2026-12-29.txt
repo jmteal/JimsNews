@@ -1,0 +1,32 @@
+A: Good morning, and welcome to the JimsNews Daily Briefing for Tuesday, December twenty-ninth. Just a few days left in twenty twenty-six.
+B: A I first, then finance. We'll start with the big themes across our sources, then get into the stories.
+A: The A I news covers the worst hacks of the year, including breaches of A I agents, and a Times critic's argument that A I has ended photography as we've known it.
+B: The money news covers new details in the Megaspeed chip case, the chip export law, soaring student loan delinquencies, cities taking back their utilities, and a few business stories worth a look.
+A: Two themes in A I this morning. First, A I as a security risk, as attackers go after the agents companies are now deploying.
+B: Second, A I reshaping old institutions, from the office to the photograph itself.
+A: Both point to the same question heading into the new year: what can we still trust?
+B: WIRED has published its list of the worst hacks of twenty twenty-six, put together by Lily Hay Newman and Matt Burgess.
+A: WIRED's headline examples are secret breaches of A I agents, attacks on American water utilities, and, as WIRED puts it simply, the fridges. Those are among the biggest digital threats of the year.
+B: The A I agent breaches stand out. As more companies hand tasks to A I agents, those agents become a new target, and WIRED says some of this year's breaches happened out of public view.
+A: Over at The Times, critic Jason Farago writes that A I has written the death warrant for photography as a social institution.
+B: The Morning sets the scene. In the summer of eighteen twenty-seven, Nicéphore Niépce set a pewter plate by a window of his family estate in Burgundy and produced what some consider the first photograph.
+A: Farago's argument is that photography has shaped our media, our law, our health and our sexuality for two hundred years, and that A I is bringing that era to a close.
+B: It's the second Times piece in two days on A I upending an institution, after Monday's opinion essay by a Princeton professor arguing that A I is making workplaces congested rather than more productive.
+A: Now finance, and three themes. First, the fight over A I chips, with new details on how they reached China.
+B: Second, strain on household budgets, from student loans to electricity bills.
+A: And third, accountability in business, from Silicon Valley fraud to government contracting.
+B: The Times reports that internal Megaspeed documents show how Alice Huang, with help from Jensen Huang and others, turned the obscure company into a pipeline to China for American A I chips.
+A: For context, The Morning reported on Monday that prosecutors in Singapore had filed criminal charges against Megaspeed, accusing it of illegally diverting Nvidia chips to China.
+B: Meanwhile, The Washington Post's newsletter The Seven says President Trump will let new chip export restrictions become law without his signature. He has called the measure unnecessary and harmful to relations with China.
+A: The Post says that will raise tensions with Congress over the Nvidia scandal, in which, it reports, Nvidia's most advanced chips were smuggled into China while the company's chief executive had an affair with a suspected spy.
+B: On household finances, The Seven says student loan delinquencies are soaring. In the third quarter of twenty twenty-six, the share of student loan dollars at least ninety days past due climbed to ten point nine percent, according to the Federal Reserve Bank of New York.
+A: The Post says borrowers who have fallen behind can head off damaged credit or garnished wages by contacting their loan servicer early, and that there are short and long term options available.
+B: The Times reports that poor service and rising electricity costs are leading some cities to take their utilities back from private companies.
+A: In Silicon Valley news, The Times says longtime lawyers for Elizabeth Holmes, the disgraced founder of Theranos, will no longer represent her as she seeks to overturn her fraud conviction.
+B: WIRED's Vittoria Elliott reports that more than a year after the so-called Department of Government Efficiency tried to cut federal spending by eliminating contracts, its architects are now looking to become government contractors themselves.
+A: And a follow-up from The Morning. Its most clicked link on Monday was about pickleball's falling popularity, after a major court franchiser filed for bankruptcy.
+B: As always, this is the newsletters' commentary, not investment advice.
+A: That's the daily briefing. Sources today: The New York Times, The Washington Post and WIRED.
+B: Coming up, watch for more fallout from the Megaspeed documents, and how the chip export law takes effect.
+A: And keep an eye on whether A I agent security becomes a bigger story in the new year.
+B: Thanks for listening, and have a good Tuesday.
