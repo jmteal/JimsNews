@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Special: A Multica Primer for the Home Lab</title>
+      <description>A long-form primer on Multica, the shared task board for coding agents: architecture, capabilities, risks, home lab and project uses, continuous learning, outside commentary and best practices. Links to all 18 sources are in the JimsNews repository.</description>
+      <pubDate>Tue, 29 Dec 2026 11:24:58 -0800</pubDate>
+      <guid isPermaLink="false">special-2026-12-29-multica</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/special-2026-12-29-multica.mp3" length="22021834" type="audio/mpeg"/>
+      <itunes:duration>00:22:56</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Daily Briefing, December 29, 2026</title>
       <description>WIRED on the worst hacks of twenty twenty-six, including secret A I agent breaches, and on the architects of the government efficiency drive seeking federal contracts; The New York Times on A I and the end of photography as a social institution, internal Megaspeed documents on a chip pipeline to China, cities taking back their utilities, Elizabeth Holmes losing her lawyers and pickleball's slump; and The Washington Post on the chip export law, the Nvidia scandal and soaring student loan delinquencies. Sources: The New York Times, The Washington Post, WIRED.</description>
       <pubDate>Tue, 29 Dec 2026 07:01:07 -0800</pubDate>
