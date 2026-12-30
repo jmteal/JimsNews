@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Daily Briefing, December 30, 2026</title>
+      <description>The New York Times on offensive remarks from Meta's A I chief, a break-in that stole code from two Google A I models, and an opinion piece on the financial moment; The Washington Post on the year A I broke mathematics, California's coming right to speak to a human, Asian automakers set to outsell Detroit, record spare bedrooms and travel costs; and WIRED on Big Oil buying carbon removal as Big Tech pulls back, plus the data center backlash. Sources: The New York Times, The Washington Post, WIRED.</description>
+      <pubDate>Wed, 30 Dec 2026 07:00:54 -0800</pubDate>
+      <guid isPermaLink="false">daily-2026-12-30</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2026-12-30.mp3" length="4212220" type="audio/mpeg"/>
+      <itunes:duration>00:04:23</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Special: A Multica Primer for the Home Lab</title>
       <description>A long-form primer on Multica, the shared task board for coding agents: architecture, capabilities, risks, home lab and project uses, continuous learning, outside commentary and best practices. Links to all 18 sources are in the JimsNews repository.</description>
       <pubDate>Tue, 29 Dec 2026 11:24:58 -0800</pubDate>
