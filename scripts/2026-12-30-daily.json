@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "date": "2026-12-30",
+  "feed": "daily",
+  "guid": "daily-2026-12-30",
+  "title": "JimsNews Daily Briefing, December 30, 2026",
+  "description": "The New York Times on offensive remarks from Meta's A I chief, a break-in that stole code from two Google A I models, and an opinion piece on the financial moment; The Washington Post on the year A I broke mathematics, California's coming right to speak to a human, Asian automakers set to outsell Detroit, record spare bedrooms and travel costs; and WIRED on Big Oil buying carbon removal as Big Tech pulls back, plus the data center backlash.",
+  "voices": {
+    "A": {
+      "name": "Ava",
+      "voice": "af_heart"
+    },
+    "B": {
+      "name": "Michael",
+      "voice": "am_michael"
+    }
+  },
+  "speed": 1.0,
+  "pause_ms": {
+    "turn": 350,
+    "segment": 900
+  },
+  "sources": [
+    {
+      "name": "The New York Times",
+      "url": ""
+    },
+    {
+      "name": "The Washington Post",
+      "url": ""
+    },
+    {
+      "name": "WIRED",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "open",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, and welcome to the JimsNews Daily Briefing for Wednesday, December thirtieth. Just two days left in twenty twenty-six."
+        },
+        {
+          "speaker": "B",
+          "text": "A I first, then finance. We'll start with the big themes across our sources, then get into the stories."
+        },
+        {
+          "speaker": "A",
+          "text": "The A I news covers offensive remarks from Meta's A I chief, a break-in at Google that hit its A I models, and the year A I broke mathematics."
+        },
+        {
+          "speaker": "B",
+          "text": "The money news covers Big Oil stepping into carbon removal, Asian automakers set to overtake Detroit, and a record number of spare bedrooms."
+        }
+      ]
+    },
+    {
+      "id": "ai-themes",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Two themes in A I this morning. First, the human question: what's left for people as A I advances, from mathematics to customer service."
+        },
+        {
+          "speaker": "B",
+          "text": "Second, the security of A I itself, as attackers go after the models companies have built."
+        },
+        {
+          "speaker": "A",
+          "text": "Both feed a growing backlash heading into the new year."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "The Times has an exclusive on Meta's twenty-nine-year-old A I chief. Speaking to tech entrepreneurs, he said humans would be supplanted by A I."
+        },
+        {
+          "speaker": "A",
+          "text": "The Times describes his language as unsparing and at times offensive, including a slur he used to describe people. It's a rare look at how some industry leaders talk in private about people and machines."
+        },
+        {
+          "speaker": "B",
+          "text": "Also from The Times: Google said an attacker had broken into its systems and stolen code from two of its A I models."
+        },
+        {
+          "speaker": "A",
+          "text": "That comes a day after WIRED's list of the worst hacks of twenty twenty-six, which flagged secret breaches of A I agents. Now the models themselves are a target."
+        },
+        {
+          "speaker": "B",
+          "text": "The Washington Post's newsletter The Seven calls twenty twenty-six the year that A I broke mathematics."
+        },
+        {
+          "speaker": "A",
+          "text": "The Post says A I solved some of math's greatest mysteries this year, leaving mathematicians puzzling over answers they don't understand, and wondering what's left for humans."
+        },
+        {
+          "speaker": "B",
+          "text": "The Post's argument is that math's abstract nature made it vulnerable first, but as A I improves, other fields could feel the impact too."
+        },
+        {
+          "speaker": "A",
+          "text": "The Post also points to a chatbot backlash. In California, it says, speaking to a human will soon be a right."
+        },
+        {
+          "speaker": "B",
+          "text": "And WIRED is resurfacing an August piece by Molly Taft on how data centers broke American politics, what she calls the great data center backlash of twenty twenty-six."
+        },
+        {
+          "speaker": "A",
+          "text": "Taft draws lessons from some unlikely sources, including the Unabomber, Steve Bannon's tech guy and Bernie Sanders."
+        }
+      ]
+    },
+    {
+      "id": "finance-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Now finance, and three themes. First, A I changing where corporate money goes, including Big Tech's climate spending."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, a shift in the American auto market, with Detroit losing ground."
+        },
+        {
+          "speaker": "B",
+          "text": "And third, housing, household spending and the broader economic mood as the year ends."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "WIRED's Brian Kahn reports that Big Tech used to spend billions on carbon removal to meet its climate goals. WIRED says A I and President Trump have led to a huge dip in that spending."
+        },
+        {
+          "speaker": "B",
+          "text": "But carbon dioxide has a surprising new buyer. WIRED's headline asks whether Big Oil is carbon removal's new hero."
+        },
+        {
+          "speaker": "A",
+          "text": "The Washington Post reports that, for the first time, top Asian automakers are set to outsell Detroit's Big Three in the United States."
+        },
+        {
+          "speaker": "B",
+          "text": "That would be a milestone for a home market Detroit has long led."
+        },
+        {
+          "speaker": "A",
+          "text": "The Post also looks at how Americans ended up with a record number of extra bedrooms."
+        },
+        {
+          "speaker": "B",
+          "text": "Over at The Times, an opinion piece comes from a writer who says they saw the financial crisis coming, and who offers a read on the current moment."
+        },
+        {
+          "speaker": "A",
+          "text": "And for travel budgets, The Post tested JetBlue's new first-class service to see if it's worth the price, and has tips on paying less for hotel bookings."
+        },
+        {
+          "speaker": "B",
+          "text": "As always, this is the newsletters' commentary, not investment advice."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That's the daily briefing. Sources today: The New York Times, The Washington Post and WIRED."
+        },
+        {
+          "speaker": "B",
+          "text": "Coming up, watch for more on the Google break-in, and any fallout from the Meta A I chief's remarks."
+        },
+        {
+          "speaker": "A",
+          "text": "And keep an eye on whether California's right to talk to a human catches on elsewhere in the new year."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks for listening, and have a good Wednesday."
+        }
+      ]
+    }
+  ]
+}
