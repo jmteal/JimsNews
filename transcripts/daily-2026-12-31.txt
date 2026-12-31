@@ -1,0 +1,32 @@
+A: Good morning, and welcome to the JimsNews Daily Briefing for Thursday, December thirty-first. It's New Year's Eve, the last day of twenty twenty-six.
+B: A I first, then finance. We'll start with the big themes across our sources, then get into the stories.
+A: The A I news covers SpaceX engineers caught using a rival's A I models, a government warning about encryption, and A I moving into the doctor's office and even the brain.
+B: The money news covers the undoing of one of A I's most powerful executives, a big settlement from Snap, and a jaw-dropping billing error.
+A: Two themes in A I this morning. First, trust and security: who gets to use A I models, and what A I could break, including the encryption that protects our data.
+B: Second, A I getting personal, moving into medical exam rooms and, if some technologists get their way, directly into the human brain.
+A: Both raise questions about rules and rights heading into twenty twenty-seven.
+B: The Morning from The Times reports that engineers at SpaceX covertly used Anthropic's A I models to train its Grok chatbot.
+A: According to The Times, Anthropic caught on and cut off access. It's a sharp example of how fiercely A I companies are competing, and how guarded they are about their models.
+B: It also follows the Google break-in we covered yesterday, where code from two A I models was stolen. Protecting the models themselves is becoming a story of its own.
+A: Also from The Times: the National Security Agency disclosed a list of specific encryption algorithms that it said could be threatened by advancements in artificial intelligence.
+B: Encryption underpins everything from private messages to online payments, so a warning like that matters well beyond government systems.
+A: Over at WIRED, Emily Mullin has a piece called Get Ready for A I in Your Brain.
+B: WIRED says tech enthusiasts have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through brain-computer interfaces.
+A: WIRED also has a first-person piece from Joshua Winowiecki, a nurse, about A I medical scribes.
+B: He writes that A I will likely be in the room to record and transcribe many patients' next doctor's appointment, and he lays out the benefits, the risks, and patients' rights.
+A: And for a lighter look back, WIRED's Reece Rogers has a twelve-question news quiz on what WIRED calls an absolutely chaotic year in tech, from robotic ducks to viral raccoons.
+B: Now finance, and three themes. First, power and politics at the top of the A I industry.
+A: Second, the financial cost when tech companies face claims of harm.
+B: And third, money going astray, in a health care billing system that let a huge error through.
+A: The Times has a piece headlined The End of the Affair, about President Trump's silence and what it calls the undoing of Jensen Huang, the head of chip maker Nvidia.
+B: The newsletter carries only the headline, so details are thin. But Huang has been central to the A I boom, so it's one to watch.
+A: The Times also reports that Snap, the company that owns Snapchat, will pay three hundred fifty million dollars and change its app.
+B: That's to settle claims that it endangered children with addictive features. It's a reminder that design choices can carry a real price tag for tech companies.
+A: Today's number from The Morning is two hundred sixty-three million dollars. That's how much a government system paid a doctor in Texas for one patient visit.
+B: The Times says the amount was a data entry error, but arbitrators approved it anyway.
+A: And for those with money to spend, WIRED's Christopher Null reviews a four thousand dollar machine that handwrites letters for you.
+B: As always, this is the newsletters' commentary, not investment advice.
+A: That's the daily briefing. Sources today: The New York Times and WIRED.
+B: Coming up, watch for any fallout between SpaceX and Anthropic, and for how companies respond to the National Security Agency's encryption warning.
+A: And keep an eye out for more detail on the Jensen Huang story as the new year begins.
+B: Thanks for listening, have a good Thursday, and a happy New Year.
