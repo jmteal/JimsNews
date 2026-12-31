@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "date": "2026-12-31",
+  "feed": "daily",
+  "guid": "daily-2026-12-31",
+  "title": "JimsNews Daily Briefing, December 31, 2026",
+  "description": "The New York Times on SpaceX engineers secretly using Anthropic's A I models to train Grok, a National Security Agency list of encryption at risk from A I, the undoing of Jensen Huang, Snap's three hundred fifty million dollar settlement and a two hundred sixty-three million dollar billing error; and WIRED on A I in the brain, A I medical scribes, a year-in-tech quiz and a four thousand dollar handwriting robot.",
+  "voices": {
+    "A": {
+      "name": "Ava",
+      "voice": "af_heart"
+    },
+    "B": {
+      "name": "Michael",
+      "voice": "am_michael"
+    }
+  },
+  "speed": 1.0,
+  "pause_ms": {
+    "turn": 350,
+    "segment": 900
+  },
+  "sources": [
+    {
+      "name": "The New York Times",
+      "url": ""
+    },
+    {
+      "name": "WIRED",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "open",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, and welcome to the JimsNews Daily Briefing for Thursday, December thirty-first. It's New Year's Eve, the last day of twenty twenty-six."
+        },
+        {
+          "speaker": "B",
+          "text": "A I first, then finance. We'll start with the big themes across our sources, then get into the stories."
+        },
+        {
+          "speaker": "A",
+          "text": "The A I news covers SpaceX engineers caught using a rival's A I models, a government warning about encryption, and A I moving into the doctor's office and even the brain."
+        },
+        {
+          "speaker": "B",
+          "text": "The money news covers the undoing of one of A I's most powerful executives, a big settlement from Snap, and a jaw-dropping billing error."
+        }
+      ]
+    },
+    {
+      "id": "ai-themes",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Two themes in A I this morning. First, trust and security: who gets to use A I models, and what A I could break, including the encryption that protects our data."
+        },
+        {
+          "speaker": "B",
+          "text": "Second, A I getting personal, moving into medical exam rooms and, if some technologists get their way, directly into the human brain."
+        },
+        {
+          "speaker": "A",
+          "text": "Both raise questions about rules and rights heading into twenty twenty-seven."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "The Morning from The Times reports that engineers at SpaceX covertly used Anthropic's A I models to train its Grok chatbot."
+        },
+        {
+          "speaker": "A",
+          "text": "According to The Times, Anthropic caught on and cut off access. It's a sharp example of how fiercely A I companies are competing, and how guarded they are about their models."
+        },
+        {
+          "speaker": "B",
+          "text": "It also follows the Google break-in we covered yesterday, where code from two A I models was stolen. Protecting the models themselves is becoming a story of its own."
+        },
+        {
+          "speaker": "A",
+          "text": "Also from The Times: the National Security Agency disclosed a list of specific encryption algorithms that it said could be threatened by advancements in artificial intelligence."
+        },
+        {
+          "speaker": "B",
+          "text": "Encryption underpins everything from private messages to online payments, so a warning like that matters well beyond government systems."
+        },
+        {
+          "speaker": "A",
+          "text": "Over at WIRED, Emily Mullin has a piece called Get Ready for A I in Your Brain."
+        },
+        {
+          "speaker": "B",
+          "text": "WIRED says tech enthusiasts have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through brain-computer interfaces."
+        },
+        {
+          "speaker": "A",
+          "text": "WIRED also has a first-person piece from Joshua Winowiecki, a nurse, about A I medical scribes."
+        },
+        {
+          "speaker": "B",
+          "text": "He writes that A I will likely be in the room to record and transcribe many patients' next doctor's appointment, and he lays out the benefits, the risks, and patients' rights."
+        },
+        {
+          "speaker": "A",
+          "text": "And for a lighter look back, WIRED's Reece Rogers has a twelve-question news quiz on what WIRED calls an absolutely chaotic year in tech, from robotic ducks to viral raccoons."
+        }
+      ]
+    },
+    {
+      "id": "finance-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Now finance, and three themes. First, power and politics at the top of the A I industry."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, the financial cost when tech companies face claims of harm."
+        },
+        {
+          "speaker": "B",
+          "text": "And third, money going astray, in a health care billing system that let a huge error through."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The Times has a piece headlined The End of the Affair, about President Trump's silence and what it calls the undoing of Jensen Huang, the head of chip maker Nvidia."
+        },
+        {
+          "speaker": "B",
+          "text": "The newsletter carries only the headline, so details are thin. But Huang has been central to the A I boom, so it's one to watch."
+        },
+        {
+          "speaker": "A",
+          "text": "The Times also reports that Snap, the company that owns Snapchat, will pay three hundred fifty million dollars and change its app."
+        },
+        {
+          "speaker": "B",
+          "text": "That's to settle claims that it endangered children with addictive features. It's a reminder that design choices can carry a real price tag for tech companies."
+        },
+        {
+          "speaker": "A",
+          "text": "Today's number from The Morning is two hundred sixty-three million dollars. That's how much a government system paid a doctor in Texas for one patient visit."
+        },
+        {
+          "speaker": "B",
+          "text": "The Times says the amount was a data entry error, but arbitrators approved it anyway."
+        },
+        {
+          "speaker": "A",
+          "text": "And for those with money to spend, WIRED's Christopher Null reviews a four thousand dollar machine that handwrites letters for you."
+        },
+        {
+          "speaker": "B",
+          "text": "As always, this is the newsletters' commentary, not investment advice."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That's the daily briefing. Sources today: The New York Times and WIRED."
+        },
+        {
+          "speaker": "B",
+          "text": "Coming up, watch for any fallout between SpaceX and Anthropic, and for how companies respond to the National Security Agency's encryption warning."
+        },
+        {
+          "speaker": "A",
+          "text": "And keep an eye out for more detail on the Jensen Huang story as the new year begins."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks for listening, have a good Thursday, and a happy New Year."
+        }
+      ]
+    }
+  ]
+}
