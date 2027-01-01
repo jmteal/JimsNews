@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "date": "2027-01-01",
+  "feed": "daily",
+  "guid": "daily-2027-01-01",
+  "title": "JimsNews Daily Briefing, January 1, 2027",
+  "description": "The New York Times on new state A I laws taking effect, A I that may be generating new ideas, the S and P five hundred's year-end finish amid A I doubts, new tariffs on Canadian cars and Hollywood's box office rebound; and WIRED on A I agents eroding online privacy and how A I agents plunged the tech world into chaos.",
+  "voices": {
+    "A": {
+      "name": "Ava",
+      "voice": "af_heart"
+    },
+    "B": {
+      "name": "Michael",
+      "voice": "am_michael"
+    }
+  },
+  "speed": 1.0,
+  "pause_ms": {
+    "turn": 350,
+    "segment": 900
+  },
+  "sources": [
+    {
+      "name": "The New York Times",
+      "url": ""
+    },
+    {
+      "name": "WIRED",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "open",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, and welcome to the JimsNews Daily Briefing for Friday, January first, twenty twenty-seven. Happy New Year."
+        },
+        {
+          "speaker": "B",
+          "text": "A I first, then finance. We'll start with the big themes across our sources, then get into the stories."
+        },
+        {
+          "speaker": "A",
+          "text": "The A I news covers new state laws on A I that take effect today, A I agents and online privacy, and a question that would have sounded far-fetched a year ago: can A I come up with new ideas?"
+        },
+        {
+          "speaker": "B",
+          "text": "The money news covers how stocks finished twenty twenty-six, a new tariff fight with Canada, and Hollywood's best box office year since before the pandemic."
+        }
+      ]
+    },
+    {
+      "id": "ai-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Two themes in A I this morning. First, rules catching up. Lawmakers and privacy watchers are trying to set limits on what A I systems can do with people and their data."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, capability. A I agents that act on their own, and models that some skeptics now say may be doing more than repeating what they were trained on."
+        },
+        {
+          "speaker": "B",
+          "text": "Together they frame the start of twenty twenty-seven: more powerful tools, and more pressure to govern them."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The Morning from The Times reports that a number of new state laws focusing on A I transparency and user safety take effect today, on New Year's Day."
+        },
+        {
+          "speaker": "B",
+          "text": "The newsletter only points to the details, but the timing matters. Companies building chatbots and other A I tools face new state-level obligations starting this morning."
+        },
+        {
+          "speaker": "A",
+          "text": "The Times also has a striking assessment. A year ago, it says, A I seemed capable only of parroting concepts from the data it was given."
+        },
+        {
+          "speaker": "B",
+          "text": "But now, according to The Times, even skeptics say A I may be generating new ideas. That's a big shift in how the technology is being judged."
+        },
+        {
+          "speaker": "A",
+          "text": "Over at WIRED, Matt Burgess writes that A I agents are destroying online privacy in entirely new ways."
+        },
+        {
+          "speaker": "B",
+          "text": "WIRED's pitch is blunt. If you think targeted advertising is bad, wait until you see what happens when people ask A I agents to fix their lives. Handing an agent your tasks can mean handing over a lot of personal information."
+        },
+        {
+          "speaker": "A",
+          "text": "WIRED is also resurfacing one of its big stories from last May, by Steven Levy, on how A I agents plunged the tech world into chaos."
+        },
+        {
+          "speaker": "B",
+          "text": "WIRED calls it the definitive story of how Claude Code and OpenClaw kicked off what it says may be computing's biggest transformation ever."
+        },
+        {
+          "speaker": "A",
+          "text": "Read together, the two WIRED pieces show both sides of the agent boom: huge excitement about what agents can do, and real worry about what they learn along the way."
+        }
+      ]
+    },
+    {
+      "id": "finance-themes",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Now finance, and three themes. First, A I as a market mover, with doubts about the technology nearly sinking the stock market's year."
+        },
+        {
+          "speaker": "B",
+          "text": "Second, trade tension returning, this time over cars and auto parts."
+        },
+        {
+          "speaker": "A",
+          "text": "And third, a recovery story that isn't finished yet, in movie theater ticket sales."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "The Times reports that the S and P five hundred closed twenty twenty-six up six point one percent."
+        },
+        {
+          "speaker": "A",
+          "text": "That finish came after the index nearly ended the year in the red just two weeks ago, as doubts about A I intensified, according to The Times."
+        },
+        {
+          "speaker": "B",
+          "text": "In other words, A I was not just a tech story last year. It was a swing factor for the whole market, and that tug-of-war looks set to carry into the new year."
+        },
+        {
+          "speaker": "A",
+          "text": "The Times also reports that President Trump announced he would raise tariffs on Canadian cars and auto parts, reigniting a trade war."
+        },
+        {
+          "speaker": "B",
+          "text": "Carmakers and their suppliers work across that border, so it's one for the auto industry to watch in the opening weeks of twenty twenty-seven."
+        },
+        {
+          "speaker": "A",
+          "text": "Today's number from The Morning is ten point six billion dollars. That's how much North American movie theaters made in ticket sales last year."
+        },
+        {
+          "speaker": "B",
+          "text": "The Times says it was Hollywood's strongest showing since twenty nineteen."
+        },
+        {
+          "speaker": "A",
+          "text": "But the industry isn't out of the woods. Adjusted for inflation, The Times says, the box office haul was still twenty-nine percent below prepandemic levels."
+        },
+        {
+          "speaker": "B",
+          "text": "As always, this is the newsletters' commentary, not investment advice."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That's the daily briefing. Sources today: The New York Times and WIRED."
+        },
+        {
+          "speaker": "B",
+          "text": "Coming up, watch for how companies respond to the new state A I laws now in force, and for any response from Canada on the tariff increase."
+        },
+        {
+          "speaker": "A",
+          "text": "And keep an eye on whether the A I doubts that rattled stocks in December return as trading resumes in the new year."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks for listening, have a good Friday, and a happy New Year."
+        }
+      ]
+    }
+  ]
+}
