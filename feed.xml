@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Daily Briefing, January 1, 2027</title>
+      <description>The New York Times on new state A I laws taking effect, A I that may be generating new ideas, the S and P five hundred's year-end finish amid A I doubts, new tariffs on Canadian cars and Hollywood's box office rebound; and WIRED on A I agents eroding online privacy and how A I agents plunged the tech world into chaos. Sources: The New York Times, WIRED.</description>
+      <pubDate>Fri, 01 Jan 2027 07:00:57 -0800</pubDate>
+      <guid isPermaLink="false">daily-2027-01-01</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2027-01-01.mp3" length="4553978" type="audio/mpeg"/>
+      <itunes:duration>00:04:45</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Daily Briefing, December 31, 2026</title>
       <description>The New York Times on SpaceX engineers secretly using Anthropic's A I models to train Grok, a National Security Agency list of encryption at risk from A I, the undoing of Jensen Huang, Snap's three hundred fifty million dollar settlement and a two hundred sixty-three million dollar billing error; and WIRED on A I in the brain, A I medical scribes, a year-in-tech quiz and a four thousand dollar handwriting robot. Sources: The New York Times, WIRED.</description>
       <pubDate>Thu, 31 Dec 2026 07:00:49 -0800</pubDate>

@@ -1,0 +1,32 @@
+A: Good morning, and welcome to the JimsNews Daily Briefing for Friday, January first, twenty twenty-seven. Happy New Year.
+B: A I first, then finance. We'll start with the big themes across our sources, then get into the stories.
+A: The A I news covers new state laws on A I that take effect today, A I agents and online privacy, and a question that would have sounded far-fetched a year ago: can A I come up with new ideas?
+B: The money news covers how stocks finished twenty twenty-six, a new tariff fight with Canada, and Hollywood's best box office year since before the pandemic.
+B: Two themes in A I this morning. First, rules catching up. Lawmakers and privacy watchers are trying to set limits on what A I systems can do with people and their data.
+A: Second, capability. A I agents that act on their own, and models that some skeptics now say may be doing more than repeating what they were trained on.
+B: Together they frame the start of twenty twenty-seven: more powerful tools, and more pressure to govern them.
+A: The Morning from The Times reports that a number of new state laws focusing on A I transparency and user safety take effect today, on New Year's Day.
+B: The newsletter only points to the details, but the timing matters. Companies building chatbots and other A I tools face new state-level obligations starting this morning.
+A: The Times also has a striking assessment. A year ago, it says, A I seemed capable only of parroting concepts from the data it was given.
+B: But now, according to The Times, even skeptics say A I may be generating new ideas. That's a big shift in how the technology is being judged.
+A: Over at WIRED, Matt Burgess writes that A I agents are destroying online privacy in entirely new ways.
+B: WIRED's pitch is blunt. If you think targeted advertising is bad, wait until you see what happens when people ask A I agents to fix their lives. Handing an agent your tasks can mean handing over a lot of personal information.
+A: WIRED is also resurfacing one of its big stories from last May, by Steven Levy, on how A I agents plunged the tech world into chaos.
+B: WIRED calls it the definitive story of how Claude Code and OpenClaw kicked off what it says may be computing's biggest transformation ever.
+A: Read together, the two WIRED pieces show both sides of the agent boom: huge excitement about what agents can do, and real worry about what they learn along the way.
+A: Now finance, and three themes. First, A I as a market mover, with doubts about the technology nearly sinking the stock market's year.
+B: Second, trade tension returning, this time over cars and auto parts.
+A: And third, a recovery story that isn't finished yet, in movie theater ticket sales.
+B: The Times reports that the S and P five hundred closed twenty twenty-six up six point one percent.
+A: That finish came after the index nearly ended the year in the red just two weeks ago, as doubts about A I intensified, according to The Times.
+B: In other words, A I was not just a tech story last year. It was a swing factor for the whole market, and that tug-of-war looks set to carry into the new year.
+A: The Times also reports that President Trump announced he would raise tariffs on Canadian cars and auto parts, reigniting a trade war.
+B: Carmakers and their suppliers work across that border, so it's one for the auto industry to watch in the opening weeks of twenty twenty-seven.
+A: Today's number from The Morning is ten point six billion dollars. That's how much North American movie theaters made in ticket sales last year.
+B: The Times says it was Hollywood's strongest showing since twenty nineteen.
+A: But the industry isn't out of the woods. Adjusted for inflation, The Times says, the box office haul was still twenty-nine percent below prepandemic levels.
+B: As always, this is the newsletters' commentary, not investment advice.
+A: That's the daily briefing. Sources today: The New York Times and WIRED.
+B: Coming up, watch for how companies respond to the new state A I laws now in force, and for any response from Canada on the tariff increase.
+A: And keep an eye on whether the A I doubts that rattled stocks in December return as trading resumes in the new year.
+B: Thanks for listening, have a good Friday, and a happy New Year.
