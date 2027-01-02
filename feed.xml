@@ -9,6 +9,14 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="News"/>
     <item>
+      <title>JimsNews Daily Briefing, January 2, 2027</title>
+      <description>The Washington Post on Americans preparing for an A I doomsday while Congress lags; WIRED on A I agents eroding online privacy and on perpetual futures taking over prediction markets; and The New York Times on renewed strikes on Iran disrupting Gulf air travel, an apology from the head of Gucci's parent company, and Martinelli's apples getting too expensive. Sources: WIRED, The Washington Post, The New York Times.</description>
+      <pubDate>Sat, 02 Jan 2027 07:01:02 -0800</pubDate>
+      <guid isPermaLink="false">daily-2027-01-02</guid>
+      <enclosure url="https://jmteal.github.io/JimsNews/episodes/daily-2027-01-02.mp3" length="5515898" type="audio/mpeg"/>
+      <itunes:duration>00:05:45</itunes:duration>
+    </item>
+    <item>
       <title>JimsNews Daily Briefing, January 1, 2027</title>
       <description>The New York Times on new state A I laws taking effect, A I that may be generating new ideas, the S and P five hundred's year-end finish amid A I doubts, new tariffs on Canadian cars and Hollywood's box office rebound; and WIRED on A I agents eroding online privacy and how A I agents plunged the tech world into chaos. Sources: The New York Times, WIRED.</description>
       <pubDate>Fri, 01 Jan 2027 07:00:57 -0800</pubDate>

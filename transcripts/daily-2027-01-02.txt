@@ -1,0 +1,35 @@
+A: Good morning, and welcome to the JimsNews Daily Briefing for Saturday, January second, twenty twenty-seven.
+B: A I first, then finance. We'll start with the big themes across our sources, then get into the stories.
+A: On the A I side, there's a gap between how worried the public is about A I and how much attention Congress is paying. We'll also revisit WIRED's warning about A I agents and privacy.
+B: The money news covers a fast-growing corner of prediction markets, the renewed fighting with Iran and its disruption to Gulf air travel, and two consumer brands under pressure.
+B: Two themes in A I this morning. First, worry outpacing policy. The public seems to be bracing for A I risks faster than lawmakers are acting on them.
+A: Second, the personal cost of convenience. The more we hand over to A I agents, the more they learn about us.
+B: Both point to the same question for the new year: who sets the limits, and how soon.
+A: The Post Most from The Washington Post flags a story with a pointed headline. Americans are preparing for an A I doomsday. Members of Congress? Not so much.
+B: The newsletter only gives the headline, but the framing is clear. The Post sees a gap between how seriously ordinary people take A I risks and how seriously lawmakers do.
+A: The timing is notable. The New York Times reports that a new Congress will be sworn in this Sunday, with Democrats taking control after the midterms.
+B: So whatever Washington does or doesn't do about A I in the coming months will be up to a new majority.
+A: WIRED is still leading with a piece by Matt Burgess that we touched on yesterday. His argument is that A I agents are destroying online privacy in entirely new ways.
+B: WIRED's pitch is that if you think targeted advertising is bad, wait until people start asking A I agents to fix their lives. To be useful, an agent needs deep access to your accounts and habits.
+A: WIRED is also still pointing readers to a story Steven Levy wrote last May. It covers how Claude Code and OpenClaw set off what WIRED calls possibly computing's biggest transformation ever.
+B: Together, the Post and WIRED give a snapshot of where A I stands. The tools are moving fast, public unease is growing, and the rules have yet to catch up.
+A: Now finance, and three themes. First, speculation is finding new venues, as prediction markets move well beyond sports bets.
+B: Second, geopolitics is back on the economic radar, with renewed fighting in the Middle East disrupting one of the world's key travel hubs.
+A: And third, pressure on consumer brands, from rising ingredient costs to a luxury executive's costly choice of words.
+B: WIRED's Kate Knibbs reports that the biggest bet in prediction markets isn't sports. It's perps, short for perpetual futures.
+A: According to WIRED, perps let people short a stock, meaning bet on its price falling, while avoiding traditional brokerages.
+B: Perpetual futures are contracts that never expire, and they first became popular in crypto trading. WIRED sums up their spread with a deadpan two words: seems fine.
+A: That line reads as skepticism. Shorting can bring outsized losses, and doing it outside regulated brokerages raises obvious questions about protections for traders.
+B: Turning to the Middle East, The Morning from The Times reports that the United States and Israel launched a new round of strikes on Iran overnight. Iran fired back at Israel and at American military sites across the Gulf.
+A: The clearest business impact so far is on travel. The Times says airlines in the Persian Gulf, home to some of the world's busiest airports and most critical hubs, faced disruptions, cancellations and delays today.
+B: The Times also notes the war's economic weight at home. The midterm elections swung in part on voters' anger over the war and its effect on the economy.
+A: Elsewhere in The Times, the head of Gucci's parent company apologized for saying that some of its richest customers were cows who needed to be milked.
+B: That's an awkward message for a luxury group to send the very shoppers it counts on most.
+A: And one for cost watchers. The Times reports that apples grown in California's Pajaro Valley helped Martinelli's establish the signature flavor of its sparkling cider. The company now says that fruit has gotten too expensive.
+B: It's a small story, but a familiar one. Rising costs for raw ingredients are squeezing a well-known brand.
+A: The Washington Post is also pointing readers to New Year pieces on six financial moves for twenty twenty-seven and on protecting yourself from big medical bills.
+B: As always, this is the newsletters' commentary, not investment advice.
+A: That's the daily briefing. Sources today: WIRED, The Washington Post and The New York Times.
+B: Coming up, The Times says President Trump holds a news conference this morning with his intelligence chiefs, and the White House plans to detail some declassified intelligence on Iran.
+A: Also watch for further disruption to Gulf air travel, and for whether the new Congress takes up A I after it's sworn in on Sunday.
+B: Thanks for listening, and have a good Saturday.
