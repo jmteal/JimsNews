@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "date": "2027-01-02",
+  "feed": "daily",
+  "guid": "daily-2027-01-02",
+  "title": "JimsNews Daily Briefing, January 2, 2027",
+  "description": "The Washington Post on Americans preparing for an A I doomsday while Congress lags; WIRED on A I agents eroding online privacy and on perpetual futures taking over prediction markets; and The New York Times on renewed strikes on Iran disrupting Gulf air travel, an apology from the head of Gucci's parent company, and Martinelli's apples getting too expensive.",
+  "voices": {
+    "A": {
+      "name": "Ava",
+      "voice": "af_heart"
+    },
+    "B": {
+      "name": "Michael",
+      "voice": "am_michael"
+    }
+  },
+  "speed": 1.0,
+  "pause_ms": {
+    "turn": 350,
+    "segment": 900
+  },
+  "sources": [
+    {
+      "name": "WIRED",
+      "url": ""
+    },
+    {
+      "name": "The Washington Post",
+      "url": ""
+    },
+    {
+      "name": "The New York Times",
+      "url": ""
+    }
+  ],
+  "segments": [
+    {
+      "id": "open",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Good morning, and welcome to the JimsNews Daily Briefing for Saturday, January second, twenty twenty-seven."
+        },
+        {
+          "speaker": "B",
+          "text": "A I first, then finance. We'll start with the big themes across our sources, then get into the stories."
+        },
+        {
+          "speaker": "A",
+          "text": "On the A I side, there's a gap between how worried the public is about A I and how much attention Congress is paying. We'll also revisit WIRED's warning about A I agents and privacy."
+        },
+        {
+          "speaker": "B",
+          "text": "The money news covers a fast-growing corner of prediction markets, the renewed fighting with Iran and its disruption to Gulf air travel, and two consumer brands under pressure."
+        }
+      ]
+    },
+    {
+      "id": "ai-themes",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Two themes in A I this morning. First, worry outpacing policy. The public seems to be bracing for A I risks faster than lawmakers are acting on them."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, the personal cost of convenience. The more we hand over to A I agents, the more they learn about us."
+        },
+        {
+          "speaker": "B",
+          "text": "Both point to the same question for the new year: who sets the limits, and how soon."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The Post Most from The Washington Post flags a story with a pointed headline. Americans are preparing for an A I doomsday. Members of Congress? Not so much."
+        },
+        {
+          "speaker": "B",
+          "text": "The newsletter only gives the headline, but the framing is clear. The Post sees a gap between how seriously ordinary people take A I risks and how seriously lawmakers do."
+        },
+        {
+          "speaker": "A",
+          "text": "The timing is notable. The New York Times reports that a new Congress will be sworn in this Sunday, with Democrats taking control after the midterms."
+        },
+        {
+          "speaker": "B",
+          "text": "So whatever Washington does or doesn't do about A I in the coming months will be up to a new majority."
+        },
+        {
+          "speaker": "A",
+          "text": "WIRED is still leading with a piece by Matt Burgess that we touched on yesterday. His argument is that A I agents are destroying online privacy in entirely new ways."
+        },
+        {
+          "speaker": "B",
+          "text": "WIRED's pitch is that if you think targeted advertising is bad, wait until people start asking A I agents to fix their lives. To be useful, an agent needs deep access to your accounts and habits."
+        },
+        {
+          "speaker": "A",
+          "text": "WIRED is also still pointing readers to a story Steven Levy wrote last May. It covers how Claude Code and OpenClaw set off what WIRED calls possibly computing's biggest transformation ever."
+        },
+        {
+          "speaker": "B",
+          "text": "Together, the Post and WIRED give a snapshot of where A I stands. The tools are moving fast, public unease is growing, and the rules have yet to catch up."
+        }
+      ]
+    },
+    {
+      "id": "finance-themes",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Now finance, and three themes. First, speculation is finding new venues, as prediction markets move well beyond sports bets."
+        },
+        {
+          "speaker": "B",
+          "text": "Second, geopolitics is back on the economic radar, with renewed fighting in the Middle East disrupting one of the world's key travel hubs."
+        },
+        {
+          "speaker": "A",
+          "text": "And third, pressure on consumer brands, from rising ingredient costs to a luxury executive's costly choice of words."
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "WIRED's Kate Knibbs reports that the biggest bet in prediction markets isn't sports. It's perps, short for perpetual futures."
+        },
+        {
+          "speaker": "A",
+          "text": "According to WIRED, perps let people short a stock, meaning bet on its price falling, while avoiding traditional brokerages."
+        },
+        {
+          "speaker": "B",
+          "text": "Perpetual futures are contracts that never expire, and they first became popular in crypto trading. WIRED sums up their spread with a deadpan two words: seems fine."
+        },
+        {
+          "speaker": "A",
+          "text": "That line reads as skepticism. Shorting can bring outsized losses, and doing it outside regulated brokerages raises obvious questions about protections for traders."
+        },
+        {
+          "speaker": "B",
+          "text": "Turning to the Middle East, The Morning from The Times reports that the United States and Israel launched a new round of strikes on Iran overnight. Iran fired back at Israel and at American military sites across the Gulf."
+        },
+        {
+          "speaker": "A",
+          "text": "The clearest business impact so far is on travel. The Times says airlines in the Persian Gulf, home to some of the world's busiest airports and most critical hubs, faced disruptions, cancellations and delays today."
+        },
+        {
+          "speaker": "B",
+          "text": "The Times also notes the war's economic weight at home. The midterm elections swung in part on voters' anger over the war and its effect on the economy."
+        },
+        {
+          "speaker": "A",
+          "text": "Elsewhere in The Times, the head of Gucci's parent company apologized for saying that some of its richest customers were cows who needed to be milked."
+        },
+        {
+          "speaker": "B",
+          "text": "That's an awkward message for a luxury group to send the very shoppers it counts on most."
+        },
+        {
+          "speaker": "A",
+          "text": "And one for cost watchers. The Times reports that apples grown in California's Pajaro Valley helped Martinelli's establish the signature flavor of its sparkling cider. The company now says that fruit has gotten too expensive."
+        },
+        {
+          "speaker": "B",
+          "text": "It's a small story, but a familiar one. Rising costs for raw ingredients are squeezing a well-known brand."
+        },
+        {
+          "speaker": "A",
+          "text": "The Washington Post is also pointing readers to New Year pieces on six financial moves for twenty twenty-seven and on protecting yourself from big medical bills."
+        },
+        {
+          "speaker": "B",
+          "text": "As always, this is the newsletters' commentary, not investment advice."
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That's the daily briefing. Sources today: WIRED, The Washington Post and The New York Times."
+        },
+        {
+          "speaker": "B",
+          "text": "Coming up, The Times says President Trump holds a news conference this morning with his intelligence chiefs, and the White House plans to detail some declassified intelligence on Iran."
+        },
+        {
+          "speaker": "A",
+          "text": "Also watch for further disruption to Gulf air travel, and for whether the new Congress takes up A I after it's sworn in on Sunday."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks for listening, and have a good Saturday."
+        }
+      ]
+    }
+  ]
+}
